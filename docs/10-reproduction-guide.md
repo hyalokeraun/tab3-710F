@@ -22,8 +22,8 @@
 
 | Artifact | Size | Origin |
 |----------|------|--------|
-| `lenovo_tab3_7_essential_201601.tar.bz2` | 276 MB → 1.23 GB tar | Lenovo **official GPL source release** (Jan 2016, MediaTek "Andy" drop) for this exact board (F10). Supplied by the project owner; ⚠️ **original download URL never recorded** — canonical portal: `https://pcsupport.lenovo.com/<locale>/support/gpl` (blocks non-browser fetches; use a browser). **OWNER: fill in the exact URL here.** |
-| `Stock_ROM/TB3_710F_S000028_170316_ROW_DCC_SVC/` | 1.7 GB | Stock firmware (SP Flash Tool scatter layout), build `S000028` (2017-03-16). Supplied by the project owner; ⚠️ **URL never recorded. OWNER TO PROVIDE.** |
+| `lenovo_tab3_7_essential_201601.tar.bz2` | 276 MB → 1.23 GB tar | Lenovo **official GPL source release** (Jan 2016, MediaTek "Andy" drop) for this exact board (F10). Supplied by the project owner, who has kept a **safe backup** (confirmed 2026-12-15). Exact download URL never recorded — canonical portal: `https://pcsupport.lenovo.com/<locale>/support/gpl` (blocks non-browser fetches; use a browser). |
+| `Stock_ROM/TB3_710F_S000028_170316_ROW_DCC_SVC/` | 1.7 GB | Stock firmware (SP Flash Tool scatter layout), build `S000028` (2017-03-16). Supplied by the project owner, who has kept a **safe backup** (confirmed 2026-12-15). URL never recorded. |
 | `platform-tools-latest-windows.zip` | — | Google Android developer site (Windows copy kept for history; Linux: `sudo pacman -S android-tools`) |
 | `scrcpy-win64-v5.0.1/` | — | Genymobile GitHub releases (Windows copy kept for history; Linux: `sudo pacman -S scrcpy`) |
 
@@ -120,7 +120,9 @@ Full task tracking: `docs/05-project-plan.md` §12.
 
 ## 8. Publication (GitHub) handoff
 
-Repo text lives in git; binaries do **not** (D12). Release assets are staged by
+Repo text lives in git; binaries do **not** (D12). **Execution: project owner**
+(2026-12-15 decision — owner creates the GitHub repo and pushes). Release assets are
+staged by
 `scripts/make_release_assets.sh` into `release-staging/` (gitignored, regenerable):
 `zImage`, `vmlinux`, stock boot-image splits, stock `boot.img`/`recovery.img`,
 `m1-build-metadata.tar.gz` (`.config`, `Module.symvers`, `utsrelease.h`, version

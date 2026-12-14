@@ -168,9 +168,11 @@ the final incremental pass completed with zero errors.
   GPL-2.0, untracked; stock images in release = Lenovo copyright, reference only);
   git identity kept as-is (docs reference commit `3bdee24`, so no history rewrite);
   checksums manifest extended with zImage/vmlinux hashes; docs index updated (09, 10).
-- **Provenance gap (owner action):** the original download URLs for the GPL tar and
-  the stock ROM were never recorded ("user supplied", Session 3) — flagged ⚠️ in
-  doc 10 §1 for the owner to fill in.
+- **Provenance:** the original download URLs for the GPL tar and stock ROM were never
+  recorded ("user supplied", Session 3); the owner has since confirmed **safe backups**
+  of both exist (2026-12-15) — recorded in doc 10 §1. The GitHub publication push is
+  **owner-executed**: owner creates the repo and pushes; assets pre-staged in
+  `release-staging/` (regenerate anytime: `scripts/make_release_assets.sh`).
 
 **Outcome:** repository frozen and tagged `v0.1.0-m1`. Remaining handoff (needs the
 owner): create the GitHub repo, push, upload release assets, push the toolchain image
