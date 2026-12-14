@@ -44,7 +44,7 @@ trace of it**. Removing the container/image removes all of it.
 | Item | Value |
 |------|-------|
 | Image | `docker.io/library/ubuntu:14.04` (ID `13b66b487594`, pulled 2026-12-15) |
-| Snapshot image | `localhost/tab3build:trusty-gcc48-m1` (437 MB, committed 2026-12-15) — preserves the installed toolchain independently of the container; push to ghcr.io for permanent preservation (doc 10 §8) |
+| Snapshot image | `localhost/tab3build:trusty-gcc48-m1` (437 MB, committed 2026-12-15) — preserves the installed toolchain independently of the container. **Not published** (owner decision 2026-12-15): rebuild from scratch anytime with `scripts/setup_build_env.sh` — verified end-to-end from bare `ubuntu:14.04` (identical toolchain) |
 | Container name | `tab3build` |
 | Mount | `/home/rhn/programming/projects/lenovo_tab` → same path inside container |
 | Why Ubuntu 14.04 | trusty ships **gcc 4.8.4** — the exact era Lenovo used ("gcc 4.8", F6). Host Arch has gcc 16, which cannot build a 3.10 kernel. |

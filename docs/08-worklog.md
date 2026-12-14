@@ -178,6 +178,27 @@ the final incremental pass completed with zero errors.
 owner): create the GitHub repo, push, upload release assets, push the toolchain image
 to ghcr.io — exact commands in `docs/10-reproduction-guide.md` §8.
 
+### Addendum (2026-12-15, post-publication) — validation pass & image-publish decision
+
+- **Repo is live:** owner pushed `main` + tag `v0.1.0-m1` to
+  `github.com/hyalokeraun/tab3-710F` (remote HEAD = `64c9c11`; the tag dereferences
+  to it — verified via `git ls-remote`) and uploaded the `release-staging/` assets.
+- **ghcr.io image publishing CANCELLED** (owner decision — complexity not worth it;
+  the environment is script-rebuildable). The local snapshot
+  `localhost/tab3build:trusty-gcc48-m1` remains the preservation copy; the temporary
+  ghcr tag was removed.
+- **Full-pipeline validation (all passed):**
+  - `bash -n` clean on all 3 scripts; all 10 Python tools/scripts byte-compile.
+  - Stock-ROM extraction re-run **byte-exact** vs `docs/checksums.sha256`:
+    `bootimg_split.py` (boot + recovery kernels/ramdisks), `sparse2raw.py`
+    (`system.raw.img` `bb831c9a…`), XZ decomp @0x3bfc (`boot.kernel.decomp`
+    `d25f8565…`, 12,212,988 bytes).
+  - `setup_build_env.sh` **end-to-end from bare `ubuntu:14.04`** in a throwaway
+    container: exit 0, identical toolchain (cross gcc 4.8.4-…~14.04.1, host
+    gcc 4.8.4-…~14.04.4, make 3.81, binutils 2.24); the exact build command then
+    recompiled the F14 `hardwareinfo` objects in the fresh container. Test
+    container/image deleted afterwards.
+
 ## Key artifacts produced (index)
 
 | Artifact | Path | Provenance |

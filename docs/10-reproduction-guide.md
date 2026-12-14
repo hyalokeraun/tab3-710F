@@ -43,6 +43,25 @@ defect **F13** (Lenovo's own tar; Dec-2015 symlinks collide with Sep-2015 real f
 Evidence: `extracted/src/archive_defect_symlinks.txt`. The acceptance test is
 `verify_src.py` = 100%, not tar's exit code.
 
+### Stock-ROM binary extraction (analysis artifacts)
+
+```bash
+# system.img (Android sparse) -> raw ext4 image:
+python3 scripts/sparse2raw.py \
+  Stock_ROM/TB3_710F_S000028_170316_ROW_DCC_SVC/system.img \
+  extracted/raw/system.raw.img
+# boot / recovery images -> kernel + ramdisk splits:
+python3 scripts/bootimg_split.py Stock_ROM/TB3_710F_S000028_170316_ROW_DCC_SVC/boot.img \
+  --outdir extracted/boot/
+python3 scripts/bootimg_split.py Stock_ROM/TB3_710F_S000028_170316_ROW_DCC_SVC/recovery.img \
+  --outdir extracted/boot/
+# XZ-decompress the stock kernel (real stream starts at offset 0x3bfc — F6/A10):
+python3 -c "import lzma; d=open('extracted/boot/boot.kernel','rb').read(); open('extracted/boot/boot.kernel.decomp','wb').write(lzma.decompress(d[0x3bfc:]))"
+```
+
+Acceptance test: `sha256sum -c docs/checksums.sha256` — every `extracted/*` entry
+must match (re-verified byte-exact on 2026-12-15, post-freeze).
+
 ## 3. Build environment (pinned container — D10)
 
 Automated: `scripts/setup_build_env.sh` (idempotent; `--check` inspects state).
@@ -62,6 +81,10 @@ podman exec tab3build arm-linux-gnueabihf-gcc --version           # expect 4.8.4
 ```bash
 podman commit tab3build localhost/tab3build:trusty-gcc48-m1        # 437 MB image, exists since 2026-12-15
 ```
+
+Verified end-to-end 2026-12-15: `setup_build_env.sh` rebuilds an identical toolchain
+from bare `ubuntu:14.04` in a throwaway container (exit 0; the exact build command
+then recompiled the F14 driver objects there).
 
 ## 4. Kernel build (the M1 recipe)
 
@@ -120,6 +143,10 @@ Full task tracking: `docs/05-project-plan.md` §12.
 
 ## 8. Publication (GitHub) handoff
 
+> **Status: DONE 2026-12-15** — repo live at `github.com/hyalokeraun/tab3-710F`;
+> `main` + tag `v0.1.0-m1` pushed (remote HEAD `64c9c11`); release assets uploaded
+> by the owner from `release-staging/`. Commands below kept for reference.
+
 Repo text lives in git; binaries do **not** (D12). **Execution: project owner**
 (2026-12-15 decision — owner creates the GitHub repo and pushes). Release assets are
 staged by
@@ -143,10 +170,10 @@ gh release create v0.1.0-m1 release-staging/zImage release-staging/vmlinux \
     release-staging/SHA256SUMS.txt \
     --title "M1 — baseline kernel 3.10.54 (frozen 2026-12-15)" \
     --notes-file release-staging/RELEASE-NOTES-v0.1.0-m1.md
-# toolchain image (permanent preservation of the EOL trusty env):
-podman tag localhost/tab3build:trusty-gcc48-m1 ghcr.io/hyalokeraun/tab3build-toolchain:trusty-gcc48-m1
-podman login ghcr.io        # user + PAT with write:packages (or: gh auth token)
-podman push ghcr.io/hyalokeraun/tab3build-toolchain:trusty-gcc48-m1
+# Toolchain image: intentionally NOT published (owner decision 2026-12-15).
+# It stays local as localhost/tab3build:trusty-gcc48-m1 and can always be rebuilt
+# from scratch with scripts/setup_build_env.sh (verified end-to-end from bare
+# ubuntu:14.04 — identical toolchain, see §3).
 ```
 
 No-`gh` fallback: push with the two `git push` commands above, then create a Release

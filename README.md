@@ -73,8 +73,10 @@ podman exec tab3build bash -c "cd /home/rhn/programming/projects/lenovo_tab/extr
 - **Device phase** ⬜ — mtkclient confirmation + boot backup (Q1), root check (Q3);
   needs the physical tablet.
 
-- **Publication** 📦 — frozen for GitHub release `v0.1.0-m1`; binaries via Release
-  assets + toolchain image via ghcr.io (handoff: `docs/10-reproduction-guide.md` §8).
+- **Publication** 📦 — **live**: `github.com/hyalokeraun/tab3-710F`, release
+  `v0.1.0-m1` with all staged assets. The toolchain image is intentionally NOT
+  published — rebuild it anytime with `scripts/setup_build_env.sh` (verified
+  end-to-end from bare `ubuntu:14.04`, 2026-12-15).
 
 Full task tracking: `docs/05-project-plan.md`. Chronology: `docs/08-worklog.md`.
 
