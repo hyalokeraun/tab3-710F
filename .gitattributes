@@ -1,0 +1,4 @@
+# Line endings: keep text files LF on this Linux host
+*.md text eol=lf
+*.py text eol=lf
+*.sha256 text eol=lf
