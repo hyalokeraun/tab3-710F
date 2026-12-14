@@ -129,8 +129,12 @@ staged by
 string, MT8127 scatter file, all four build logs), `SHA256SUMS.txt`, release notes.
 
 ```bash
-# one-time: create repo (gh CLI: sudo pacman -S github-cli && gh auth login)
-gh repo create tab3linux --public --source . --remote origin --push
+# Repo created by the owner 2026-12-15: https://github.com/hyalokeraun/tab3-710F
+# (remote pre-configured; the machine SSH key ~/.ssh/id_ed25519 must be registered
+#  in GitHub -> Settings -> SSH and GPG keys — recorded in docs/09-installed-software.md)
+git push -u origin main
+git push origin v0.1.0-m1
+# Release assets (gh CLI: sudo pacman -S github-cli && gh auth login):
 gh release create v0.1.0-m1 release-staging/zImage release-staging/vmlinux \
     release-staging/boot.kernel release-staging/boot.kernel.decomp \
     release-staging/boot.ramdisk.cpio release-staging/recovery.kernel \
@@ -140,11 +144,11 @@ gh release create v0.1.0-m1 release-staging/zImage release-staging/vmlinux \
     --title "M1 — baseline kernel 3.10.54 (frozen 2026-12-15)" \
     --notes-file release-staging/RELEASE-NOTES-v0.1.0-m1.md
 # toolchain image (permanent preservation of the EOL trusty env):
-podman tag localhost/tab3build:trusty-gcc48-m1 ghcr.io/<USER>/tab3build-toolchain:trusty-gcc48-m1
+podman tag localhost/tab3build:trusty-gcc48-m1 ghcr.io/hyalokeraun/tab3build-toolchain:trusty-gcc48-m1
 podman login ghcr.io        # user + PAT with write:packages (or: gh auth token)
-podman push ghcr.io/<USER>/tab3build-toolchain:trusty-gcc48-m1
+podman push ghcr.io/hyalokeraun/tab3build-toolchain:trusty-gcc48-m1
 ```
 
-No-`gh` fallback: create the empty repo on github.com, then
-`git remote add origin git@github.com:<USER>/tab3linux.git && git push -u origin main --tags`,
-and upload `release-staging/*` via the web UI (notes file included).
+No-`gh` fallback: push with the two `git push` commands above, then create a Release
+from tag `v0.1.0-m1` in the web UI and upload `release-staging/*` there (paste
+`RELEASE-NOTES-v0.1.0-m1.md` into the description).

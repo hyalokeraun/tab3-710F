@@ -11,11 +11,19 @@
 
 ---
 
-## Layer 0 — Host (Arch Linux): NOTHING installed by the project yet
+## Layer 0 — Host (Arch Linux): no pacman packages; one SSH keypair (freeze addition)
 
 No pacman packages were installed during the migration session. The kernel build
 runs entirely inside the podman container (Layer 1), so the host needs **no**
 build toolchain at all.
+
+**SSH keypair (added 2026-12-15, publication push):** `~/.ssh/id_ed25519` + `.pub`
+(ed25519, no passphrase, comment `rhn@lunar-tab3linux`), generated for pushing to
+`github.com:hyalokeraun/tab3-710F`. The public half is registered in GitHub →
+Settings → SSH and GPG keys. Remove: `rm ~/.ssh/id_ed25519 ~/.ssh/id_ed25519.pub`
+and revoke the key on GitHub. `~/.ssh/known_hosts` gained github.com's host key
+(fingerprint `SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU` — matches
+GitHub's published ED25519 value, verified genuine).
 
 **Pending (user-run, optional, for device-interaction phases only):**
 
@@ -109,7 +117,10 @@ rm -rf ~/.venv-mtkclient
 sudo rm -f /etc/udev/rules.d/*mtk*   # adjust to actual rule filenames
 sudo udevadm control --reload
 
-# 3. Host packages (only if the pending Layer-0 installs were done)
+# 3. Host artifacts
+rm -f ~/.ssh/id_ed25519 ~/.ssh/id_ed25519.pub   # also revoke the key on GitHub
+
+# 4. Host packages (only if the pending Layer-0 installs were done)
 sudo pacman -R bc android-tools scrcpy   # errors if not installed; harmless
 sudo pacman -Qtdq   # review orphans, then: sudo pacman -Rns <orphans>
 
