@@ -4,7 +4,8 @@
 > **Target device:** Lenovo Tab 3 7 Essential (model **TB3-710F**)
 > **Status:** Phase 1 (build environment) ✅ complete — rootless podman Ubuntu 14.04
 > container with gcc 4.8.4 (`tab3build`). Phase 2 (baseline kernel build) ✅ complete — zImage 3.10.54 built & verified.
-> **Last updated:** 2026-12-15 (Linux migration session)
+> **Project status:** ⏸️ **Paused at M1** (2026-12-15) — frozen for publication.
+> **Last updated:** 2026-12-15 (publication freeze)
 
 This folder is the single source of truth for the project. It records **what we
 know**, **how we know it**, **what we got wrong and fixed**, and **what we plan to
@@ -27,6 +28,8 @@ clearly marked as an *assumption* / *open question*.
 | 06 | `06-decision-log.md` | *Why did we choose* this approach over others? |
 | 07 | `07-glossary.md` | Plain-English definitions of every technical term used |
 | 08 | `08-worklog.md` | Chronological record of everything done, session by session |
+| 09 | `09-installed-software.md` | What software is installed where, and how to remove it |
+| 10 | `10-reproduction-guide.md` | Zero → built kernel: exact commands, provenance, troubleshooting, publication handoff |
 
 **Start here if you are new:** read `README.md` → `00-project-charter.md` →
 `02-findings-and-analysis.md` → `05-project-plan.md`.

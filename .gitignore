@@ -9,6 +9,9 @@ lenovo_tab3_7_essential_201601.tar.bz2
 *.img
 *.raw
 
+# === Release staging (regenerable via scripts/make_release_assets.sh) ===
+release-staging/
+
 # === Python/build cruft ===
 __pycache__/
 *.pyc

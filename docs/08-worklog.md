@@ -140,6 +140,42 @@ toolchain; start the Phase 2 baseline kernel build.
 `-j4` OOMed at the xzkern/zImage stage (host has 3.7 GiB RAM) — use **`-j2`**;
 the final incremental pass completed with zero errors.
 
+## Session 6 — Publication freeze: preservation, reproduction docs, release staging (2026-12-15)
+
+**Objective:** pause the project at M1 in a state a stranger can inspect and reproduce.
+
+- **Preservation:** committed the build container to image
+  `localhost/tab3build:trusty-gcc48-m1` (437 MB) — the gcc 4.8.4 toolchain had lived
+  only in the container's writable layer (one `podman rm` from oblivion). Copied all
+  four build logs (`/tmp/kernel_build*.log`) into tracked `docs/build-logs/` — they
+  are the primary evidence for F14 and the `-j4` OOM.
+- **Reproduction:** new `docs/10-reproduction-guide.md` (prerequisites, provenance,
+  extraction, container bootstrap with the trusty quirks, exact build command,
+  verification, troubleshooting appendix, resume checklist, publication handoff) plus
+  executables `scripts/setup_build_env.sh`, `scripts/build_kernel.sh`,
+  `scripts/make_release_assets.sh` (each with a `--check` / regeneration path).
+- **Corrections (verified against current mainline, 2026-12-15):** F7/A9/hardware-
+  profile claimed "no mainline Utgard driver" — **wrong**: `lima` supports Mali-400/450
+  (mainline Kconfig: "LIMA (DRM support for ARM Mali 400/450 GPU)"; binding
+  `arm,mali-utgard.yaml` exists). Practical conclusion unchanged (lima needs a KMS
+  display pipeline MT8127 lacks upstream). New correction **A11**. F11 re-verified:
+  current mainline has **no `mediatek,mt8127*` DT binding** — Phase 6 stays abandoned.
+- **Release staging:** `scripts/make_release_assets.sh` populates `release-staging/`
+  (gitignored): zImage, vmlinux, boot-image splits, stock boot/recovery.img,
+  `m1-build-metadata.tar.gz` (.config, Module.symvers, utsrelease.h, version string,
+  MT8127 scatter file, all build logs), SHA256SUMS.txt, release notes.
+- **Hygiene:** secret scan clean; LICENSE added (MIT for repo text; kernel tree stays
+  GPL-2.0, untracked; stock images in release = Lenovo copyright, reference only);
+  git identity kept as-is (docs reference commit `3bdee24`, so no history rewrite);
+  checksums manifest extended with zImage/vmlinux hashes; docs index updated (09, 10).
+- **Provenance gap (owner action):** the original download URLs for the GPL tar and
+  the stock ROM were never recorded ("user supplied", Session 3) — flagged ⚠️ in
+  doc 10 §1 for the owner to fill in.
+
+**Outcome:** repository frozen and tagged `v0.1.0-m1`. Remaining handoff (needs the
+owner): create the GitHub repo, push, upload release assets, push the toolchain image
+to ghcr.io — exact commands in `docs/10-reproduction-guide.md` §8.
+
 ## Key artifacts produced (index)
 
 | Artifact | Path | Provenance |
@@ -155,13 +191,17 @@ the final incremental pass completed with zero errors.
 | Source verification | `extracted/src_verify.txt` | Session 3 (F10) |
 | Filesystem inventories | `extracted/inv/ls_root.txt`, `walk_full.txt` | Session 1 (F3) |
 | **Documentation set** | `docs/` | Session 4 (this) |
+| Build logs (evidence: F14 failure / OOM / success) | `docs/build-logs/kernel_build{,2,3,4}.log` | Sessions 5–6 |
+| Reproduction guide + build scripts | `docs/10-reproduction-guide.md`, `scripts/*.sh` | Session 6 |
+| Toolchain image snapshot | `localhost/tab3build:trusty-gcc48-m1` (podman, 437 MB) | Session 6 |
 
 ---
 
 ## Current state & immediate next step
 
-- **State:** Phase 1 ✅, Phase 2 ✅ — **M0 ✅, M1 ✅** (zImage 3.10.54 built & verified).
-- **Blocked on:** Q1 (on-device mtkclient confirmation) and Q3 (root) — both need the
-  physical tablet over USB.
-- **Next action:** Device phase — mtkclient install + BROM confirmation + stock boot
-  backup (Q1), root check (Q3). Needs the physical tablet. See `05-project-plan.md` §12.
+- **State:** Phase 1 ✅, Phase 2 ✅ — **M0 ✅, M1 ✅**. Project **paused at M1** and
+  frozen for publication (2026-12-15).
+- **Blocked on:** nothing locally — device-phase questions (Q1 mtkclient/BROM, Q3 root)
+  need the physical tablet over USB.
+- **Next action:** publish to GitHub per `docs/10-reproduction-guide.md` §8 handoff,
+  then device phase. See `05-project-plan.md` §12.
