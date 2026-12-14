@@ -36,6 +36,7 @@ trace of it**. Removing the container/image removes all of it.
 | Item | Value |
 |------|-------|
 | Image | `docker.io/library/ubuntu:14.04` (ID `13b66b487594`, pulled 2026-12-15) |
+| Snapshot image | `localhost/tab3build:trusty-gcc48-m1` (437 MB, committed 2026-12-15) — preserves the installed toolchain independently of the container; push to ghcr.io for permanent preservation (doc 10 §8) |
 | Container name | `tab3build` |
 | Mount | `/home/rhn/programming/projects/lenovo_tab` → same path inside container |
 | Why Ubuntu 14.04 | trusty ships **gcc 4.8.4** — the exact era Lenovo used ("gcc 4.8", F6). Host Arch has gcc 16, which cannot build a 3.10 kernel. |
@@ -59,6 +60,7 @@ trace of it**. Removing the container/image removes all of it.
 ```bash
 podman stop tab3build
 podman rm tab3build
+podman rmi localhost/tab3build:trusty-gcc48-m1   # the preservation snapshot
 podman rmi docker.io/library/ubuntu:14.04
 podman system prune -f        # optional: clear dangling layers/cache
 ```
@@ -84,6 +86,9 @@ Planned install method: **Python venv** (isolated) + udev rules.
 | `tools/verify_src.py` | rewritten for Linux (old Windows version preserved in git history, commit `3bdee24`) | `git checkout 3bdee24 -- tools/verify_src.py` |
 | `extracted/src/reextract.log`, `extracted/src/tar_listing.txt`, `extracted/src/archive_defect_symlinks.txt` | re-extraction records (F13 evidence) | delete files |
 | Kernel build artifacts under `extracted/src/tree/.../kernel-3.10/` | Phase 2 baseline build output | `make mrproper` in the kernel dir, or re-extract the tar |
+| `docs/build-logs/*.log` | build evidence copies (F14 failure / OOM / success) | delete files |
+| `docs/10-reproduction-guide.md`, `scripts/setup_build_env.sh`, `scripts/build_kernel.sh`, `scripts/make_release_assets.sh`, `LICENSE` | publication-freeze additions | delete files |
+| `release-staging/` | regenerable release assets | delete dir; `scripts/make_release_assets.sh` recreates it |
 | `.git/` repo | version control | `rm -rf .git` (destroys history!) |
 
 **Git identity note:** repo-local `user.name=rhn`, `user.email=rhn@lunar` are
@@ -97,7 +102,7 @@ cd /home/rhn/programming/projects/lenovo_tab
 
 # 1. Build container + image (removes ALL toolchain software)
 podman stop tab3build && podman rm tab3build
-podman rmi docker.io/library/ubuntu:14.04
+podman rmi localhost/tab3build:trusty-gcc48-m1 docker.io/library/ubuntu:14.04
 
 # 2. mtkclient (when installed): delete venv dir, remove udev rules, leave groups
 rm -rf ~/.venv-mtkclient

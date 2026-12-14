@@ -1,0 +1,2600 @@
+nohup: ignoring input
+scripts/kconfig/conf --silentoldconfig Kconfig
+drivers/misc/mediatek/Kconfig.drivers:1638:warning: type of 'MTK_COMBO_NAND_SUPPORT' redefined from 'tristate' to 'boolean'
+  WRAP    arch/arm/include/generated/asm/auxvec.h
+  WRAP    arch/arm/include/generated/asm/bitsperlong.h
+  CHK     include/generated/uapi/linux/version.h
+  WRAP    arch/arm/include/generated/asm/cputime.h
+  WRAP    arch/arm/include/generated/asm/current.h
+  WRAP    arch/arm/include/generated/asm/emergency-restart.h
+  WRAP    arch/arm/include/generated/asm/errno.h
+  UPD     include/generated/uapi/linux/version.h
+  WRAP    arch/arm/include/generated/asm/exec.h
+  WRAP    arch/arm/include/generated/asm/ioctl.h
+  WRAP    arch/arm/include/generated/asm/ipcbuf.h
+  WRAP    arch/arm/include/generated/asm/irq_regs.h
+  WRAP    arch/arm/include/generated/asm/kdebug.h
+  WRAP    arch/arm/include/generated/asm/local.h
+  WRAP    arch/arm/include/generated/asm/local64.h
+  WRAP    arch/arm/include/generated/asm/msgbuf.h
+  WRAP    arch/arm/include/generated/asm/param.h
+  WRAP    arch/arm/include/generated/asm/parport.h
+  WRAP    arch/arm/include/generated/asm/poll.h
+  WRAP    arch/arm/include/generated/asm/resource.h
+  WRAP    arch/arm/include/generated/asm/sections.h
+  WRAP    arch/arm/include/generated/asm/segment.h
+  WRAP    arch/arm/include/generated/asm/sembuf.h
+  WRAP    arch/arm/include/generated/asm/serial.h
+  WRAP    arch/arm/include/generated/asm/shmbuf.h
+  WRAP    arch/arm/include/generated/asm/simd.h
+  WRAP    arch/arm/include/generated/asm/siginfo.h
+  WRAP    arch/arm/include/generated/asm/sizes.h
+Enter main function!
+The 0th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/tools/dct/DrvGen
+The 1th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+The 2th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc
+The 3th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc
+The 4th param is: 
+kpd_h
+begin to open log file!
+DCT gen no log file for AOSP!
+start to gen code!
+start to read workspace!
+  WRAP    arch/arm/include/generated/asm/socket.h
+Enter main function!
+The 0th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/tools/dct/DrvGen
+The 1th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+The 2th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc
+The 3th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc
+The 4th param is: 
+eint_h
+begin to open log file!
+DCT gen no log file for AOSP!
+start to gen code!
+start to read workspace!
+  WRAP    arch/arm/include/generated/asm/sockios.h
+  WRAP    arch/arm/include/generated/asm/termbits.h
+  WRAP    arch/arm/include/generated/asm/termios.h
+Enter main function!
+The 0th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/tools/dct/DrvGen
+The 1th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+The 2th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc
+The 3th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc
+The 4th param is: 
+gpio_boot_h
+begin to open log file!
+DCT gen no log file for AOSP!
+start to gen code!
+start to read workspace!
+  WRAP    arch/arm/include/generated/asm/timex.h
+  WRAP    arch/arm/include/generated/asm/trace_clock.h
+  WRAP    arch/arm/include/generated/asm/types.h
+  WRAP    arch/arm/include/generated/asm/unaligned.h
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+start to parse fig file!
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+start to parse fig file!
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+start to parse fig file!
+Enter main function!
+The 0th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/tools/dct/DrvGen
+The 1th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+The 2th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc
+The 3th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc
+The 4th param is: 
+gpio_usage_h
+begin to open log file!
+DCT gen no log file for AOSP!
+start to gen code!
+start to read workspace!
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+start to parse fig file!
+start to parse fig file!
+Start to generate cust_eint.h...
+Gen cust_eint.h successfully!
+start to parse fig file!
+start to gen gpio usage.h...
+Enter main function!
+The 0th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/tools/dct/DrvGen
+The 1th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+The 2th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc
+The 3th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc
+The 4th param is: 
+adc_h
+begin to open log file!
+DCT gen no log file for AOSP!
+start to gen code!
+start to read workspace!
+start to parse fig file!
+start to gen gpio boot.h...
+Gen cust_gpio_boot.h successfully!
+start to parse fig file!
+Start to generate cust_kpd.h...
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+start to parse fig file!
+Gen cust_kpd.h successfully
+Enter main function!
+The 0th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/tools/dct/DrvGen
+The 1th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+The 2th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc
+The 3th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc
+The 4th param is: 
+power_h
+begin to open log file!
+DCT gen no log file for AOSP!
+start to gen code!
+start to read workspace!
+Enter main function!
+The 0th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/tools/dct/DrvGen
+The 1th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+The 2th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc
+The 3th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc
+The 4th param is: 
+pmic_h
+begin to open log file!
+DCT gen no log file for AOSP!
+start to gen code!
+start to read workspace!
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+start to parse fig file!
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+start to parse fig file!
+Gen cust_gpio_boot.h successfully!
+Enter main function!
+The 0th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/tools/dct/DrvGen
+The 1th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+The 2th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct
+The 3th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc
+The 4th param is: 
+pmic_c
+begin to open log file!
+DCT gen no log file for AOSP!
+start to gen code!
+start to read workspace!
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+start to parse fig file!
+start to parse fig file!
+Start to generate cust_adc.h...
+Gen cust_adc.h successfully
+start to parse fig file!
+Enter main function!
+The 0th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/tools/dct/DrvGen
+The 1th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+The 2th param is: 
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc
+The 3th param is: 
+eint_ext_h
+begin to open log file!
+DCT gen no log file for AOSP!
+start to gen code!
+start to read workspace!
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/codegen.dws
+start to parse fig file!
+  CC      scripts/mod/empty.o
+start to parse fig file!
+Start to generate pimc_drv.h...
+Gen pimc_drv.h successfully!
+  HOSTCC  scripts/selinux/genheaders/genheaders
+  HOSTCC  scripts/mod/mk_elfconfig
+start to parse fig file!
+Start to generate pmic_drv.c...
+Gen pmic_drv.c successfully!
+  HOSTCC  scripts/kallsyms
+  CC      scripts/mod/devicetable-offsets.s
+  MKELF   scripts/mod/elfconfig.h
+  GEN     scripts/mod/devicetable-offsets.h
+  HOSTCC  scripts/selinux/mdp/mdp
+  HOSTCC  scripts/mod/modpost.o
+start to parse fig file!
+Start to generate cust_eint_ext.h...
+Gen cust_eint_ext.h succesfully!
+  CHK     include/generated/utsrelease.h
+  UPD     include/generated/utsrelease.h
+  Generating include/generated/mach-types.h
+  HOSTCC  scripts/mod/sumversion.o
+  HOSTCC  scripts/sortextable
+  CC      kernel/bounds.s
+  GEN     include/generated/bounds.h
+  CC      arch/arm/kernel/asm-offsets.s
+  HOSTCC  scripts/mod/file2alias.o
+  GEN     include/generated/asm-offsets.h
+  CALL    scripts/checksyscalls.sh
+  HOSTLD  scripts/mod/modpost
+<stdin>:1226:2: warning: #warning syscall seccomp not implemented [-Wcpp]
+  CC      init/main.o
+  CHK     include/generated/compile.h
+  HOSTCC  usr/gen_init_cpio
+  CC      arch/arm/vfp/vfpmodule.o
+  UPD     include/generated/compile.h
+  CC      arch/arm/kernel/elf.o
+  AS      arch/arm/kernel/entry-armv.o
+  GEN     usr/initramfs_data.cpio
+  AS      arch/arm/kernel/entry-common.o
+  AS      usr/initramfs_data.o
+  CC      arch/arm/kernel/irq.o
+/tmp/cc5CRHus.s: Assembler messages:
+/tmp/cc5CRHus.s:193: Warning: register range not in ascending order
+  LD      usr/built-in.o
+  AS      arch/arm/vfp/entry.o
+  CC      arch/arm/mm/dma-mapping.o
+  AS      arch/arm/vfp/vfphw.o
+  CC      arch/arm/vfp/vfpsingle.o
+  CC      arch/arm/kernel/opcodes.o
+  CC      init/do_mounts.o
+  CC      arch/arm/kernel/process.o
+  CC      arch/arm/vfp/vfpdouble.o
+  CC      arch/arm/mm/extable.o
+  CC      arch/arm/mm/fault.o
+  CC      arch/arm/kernel/ptrace.o
+  CC      init/do_mounts_initrd.o
+  LD      arch/arm/vfp/vfp.o
+  LD      arch/arm/vfp/built-in.o
+  CC      arch/arm/common/firmware.o
+  CC      arch/arm/mm/init.o
+  CC      init/initramfs.o
+  AS      arch/arm/common/fiq_glue.o
+  CC      arch/arm/common/fiq_glue_setup.o
+  CC      arch/arm/kernel/return_address.o
+  LD      arch/arm/common/built-in.o
+  LD      arch/arm/net/built-in.o
+  LD      arch/arm/crypto/built-in.o
+  CC      arch/arm/mach-mt8127/core.o
+  CC      arch/arm/kernel/setup.o
+  CC      init/calibrate.o
+  CC      arch/arm/mm/iomap.o
+  CC      arch/arm/mach-mt8127/timer.o
+  CC      init/init_task.o
+  CC      arch/arm/mm/fault-armv.o
+  CC      arch/arm/mach-mt8127/mt_dbg.o
+  CC      arch/arm/kernel/signal.o
+  CC      arch/arm/mach-mt8127/mt_devs.o
+  CC      init/version.o
+  CC      arch/arm/mm/flush.o
+  LD      init/mounts.o
+  LD      init/built-in.o
+  CC      arch/arm/kernel/stacktrace.o
+In file included from include/linux/amba/clcd.h:12:0,
+                 from arch/arm/mach-mt8127/mt_devs.c:16:
+include/linux/fb.h:26:0: warning: "CONFIG_DMA_SHARED_BUFFER" redefined [enabled by default]
+ #define CONFIG_DMA_SHARED_BUFFER
+ ^
+In file included from arch/arm/mach-mt8127/mt_devs.c:1:0:
+include/generated/autoconf.h:943:0: note: this is the location of the previous definition
+ #define CONFIG_DMA_SHARED_BUFFER 1
+ ^
+In file included from /home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/core/board-custom.h:4:0,
+                 from arch/arm/mach-mt8127/include/mach/devs.h:4,
+                 from arch/arm/mach-mt8127/mt_devs.c:22:
+include/generated/autoconf.h:943:0: warning: "CONFIG_DMA_SHARED_BUFFER" redefined [enabled by default]
+ #define CONFIG_DMA_SHARED_BUFFER 1
+ ^
+In file included from include/linux/amba/clcd.h:12:0,
+                 from arch/arm/mach-mt8127/mt_devs.c:16:
+include/linux/fb.h:26:0: note: this is the location of the previous definition
+ #define CONFIG_DMA_SHARED_BUFFER
+ ^
+  CC      arch/arm/mach-mt8127/mt_gpt.o
+  CC      arch/arm/kernel/sys_arm.o
+  CC      arch/arm/mm/idmap.o
+  CC      kernel/fork.o
+  CC      arch/arm/kernel/time.o
+  CC      arch/arm/mm/ioremap.o
+  CC      arch/arm/mach-mt8127/board.o
+  CC      arch/arm/kernel/traps.o
+  CC      arch/arm/mach-mt8127/ca7_timer.o
+  CC      arch/arm/mm/mmap.o
+  CC      arch/arm/mach-mt8127/mt_reg_dump.o
+  CC      arch/arm/mm/pgd.o
+  CC      arch/arm/mach-mt8127/mt_pm_init.o
+  CC      arch/arm/kernel/atags_parse.o
+  CC      arch/arm/mm/mmu.o
+  CC      arch/arm/kernel/fiq.o
+  CC      arch/arm/mach-mt8127/mt-smp.o
+  AS      arch/arm/kernel/fiqasm.o
+  AS      arch/arm/kernel/sleep.o
+  CC      arch/arm/kernel/suspend.o
+  CC      arch/arm/mach-mt8127/hotplug.o
+  CC      kernel/exec_domain.o
+  AS      arch/arm/mach-mt8127/mt-headsmp.o
+  AS      arch/arm/mach-mt8127/mt_hotplug.o
+  CC      arch/arm/mach-mt8127/mt_hotplug_mechanism.o
+  CC      arch/arm/kernel/smp.o
+  CC      arch/arm/mm/rodata.o
+  CC      kernel/panic.o
+  CC      arch/arm/mach-mt8127/eint.o
+  CC      arch/arm/mm/alignment.o
+  CC      kernel/printk.o
+arch/arm/mach-mt8127/eint.c:982:13: warning: 'mt_eint_dis_debounce' defined but not used [-Wunused-function]
+ static void mt_eint_dis_debounce(unsigned int eint_num)
+             ^
+kernel/printk.c:278:13: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ inline void mt_disable_uart()
+             ^
+kernel/printk.c:287:13: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ inline void mt_enable_uart()
+             ^
+kernel/printk.c: In function 'log_store':
+kernel/printk.c:362:5: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+     char tbuf[50];
+     ^
+  CC      arch/arm/mach-mt8127/mt_freqhopping.o
+  CC      arch/arm/kernel/smp_tlb.o
+  CC      arch/arm/mm/highmem.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from arch/arm/mach-mt8127/mt_freqhopping.c:37:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+  CC      arch/arm/kernel/thumbee.o
+  AS      arch/arm/mm/abort-ev7.o
+  AS      arch/arm/mm/pabort-v7.o
+  AS      arch/arm/mm/cache-v7.o
+  CC      arch/arm/kernel/swp_emulate.o
+  CC      arch/arm/mm/copypage-v6.o
+arch/arm/mach-mt8127/mt_freqhopping.c: In function 'update_fhctl_status':
+arch/arm/mach-mt8127/mt_freqhopping.c:307:30: warning: iteration 6u invokes undefined behavior [-Waggressive-loop-optimizations]
+                 if(pll_status[i] == PLL_STATUS_ENABLE) {
+                              ^
+arch/arm/mach-mt8127/mt_freqhopping.c:305:9: note: containing loop
+         for(i = MT658X_FH_MINIMUMM_PLL ; i <= MT658X_FH_MAXIMUMM_PLL ; i++) {
+         ^
+  CC      arch/arm/mm/context.o
+  CC      arch/arm/kernel/hw_breakpoint.o
+  AS      arch/arm/mm/tlb-v7.o
+  CC      kernel/cpu.o
+  AS      arch/arm/mm/proc-v7.o
+  LD      arch/arm/mm/built-in.o
+  CC      mm/filemap.o
+  CC      arch/arm/kernel/perf_event.o
+  CC      arch/arm/mach-mt8127/camera_isp.o
+  CC      kernel/exit.o
+In file included from /home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/drivers/misc/mediatek/dispsys/mt8127/ddp_cmdq.h:23:0,
+                 from arch/arm/mach-mt8127/camera_isp.c:43:
+include/linux/mtk_ftrace.h:31:43: warning: 'struct trace_array' declared inside parameter list [enabled by default]
+ ssize_t tracing_resize_ring_buffer(struct trace_array *tr, unsigned long size, int cpu_id);
+                                           ^
+include/linux/mtk_ftrace.h:31:43: warning: its scope is only this definition or declaration, which is probably not what you want [enabled by default]
+arch/arm/mach-mt8127/camera_isp.c: In function 'DMAErrHandler':
+arch/arm/mach-mt8127/camera_isp.c:3902:5: warning: passing argument 1 of '__raw_readl' makes pointer from integer without a cast [enabled by default]
+     MUINT32 err_ctrl = ISP_RD32(0xF50043A4);
+     ^
+In file included from include/linux/io.h:22:0,
+                 from arch/arm/mach-mt8127/include/mach/sync_write.h:6,
+                 from arch/arm/mach-mt8127/camera_isp.c:35:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/include/asm/io.h:104:19: note: expected 'const volatile void *' but argument is of type 'unsigned int'
+ static inline u32 __raw_readl(const volatile void __iomem *addr)
+                   ^
+arch/arm/mach-mt8127/camera_isp.c:3913:13: warning: passing argument 2 of '__raw_writel' makes pointer from integer without a cast [enabled by default]
+             ISP_WR32(0xF5004160, pErr[2]);
+             ^
+In file included from include/linux/io.h:22:0,
+                 from arch/arm/mach-mt8127/include/mach/sync_write.h:6,
+                 from arch/arm/mach-mt8127/camera_isp.c:35:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/include/asm/io.h:88:20: note: expected 'volatile void *' but argument is of type 'unsigned int'
+ static inline void __raw_writel(u32 val, volatile void __iomem *addr)
+                    ^
+In file included from arch/arm/mach-mt8127/camera_isp.c:27:0:
+include/linux/xlog.h:56:23: warning: passing argument 1 of '__raw_readl' makes pointer from integer without a cast [enabled by default]
+   static const struct xlog_record _xlog_rec =  \
+                       ^
+arch/arm/mach-mt8127/camera_isp.c:82:37: note: in expansion of macro 'xlog_printk'
+ #define LOG_DBG(format, args...)    xlog_printk(ANDROID_LOG_DEBUG  , "ISP", "[%s] " format, __FUNCTION__, ##args)
+                                     ^
+arch/arm/mach-mt8127/camera_isp.c:3915:13: note: in expansion of macro 'LOG_DBG'
+             LOG_DBG("(0x%08x,0x%08x),dbg(0x%08x, 0x%08x)",addr, ISP_RD32(addr),ISP_RD32(0xF5004160), ISP_RD32(0xF5004164));
+             ^
+In file included from include/linux/io.h:22:0,
+                 from arch/arm/mach-mt8127/include/mach/sync_write.h:6,
+                 from arch/arm/mach-mt8127/camera_isp.c:35:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/include/asm/io.h:104:19: note: expected 'const volatile void *' but argument is of type 'MUINT32'
+ static inline u32 __raw_readl(const volatile void __iomem *addr)
+                   ^
+In file included from arch/arm/mach-mt8127/camera_isp.c:27:0:
+include/linux/xlog.h:56:23: warning: passing argument 1 of '__raw_readl' makes pointer from integer without a cast [enabled by default]
+   static const struct xlog_record _xlog_rec =  \
+                       ^
+arch/arm/mach-mt8127/camera_isp.c:82:37: note: in expansion of macro 'xlog_printk'
+ #define LOG_DBG(format, args...)    xlog_printk(ANDROID_LOG_DEBUG  , "ISP", "[%s] " format, __FUNCTION__, ##args)
+                                     ^
+arch/arm/mach-mt8127/camera_isp.c:3915:13: note: in expansion of macro 'LOG_DBG'
+             LOG_DBG("(0x%08x,0x%08x),dbg(0x%08x, 0x%08x)",addr, ISP_RD32(addr),ISP_RD32(0xF5004160), ISP_RD32(0xF5004164));
+             ^
+In file included from include/linux/io.h:22:0,
+                 from arch/arm/mach-mt8127/include/mach/sync_write.h:6,
+                 from arch/arm/mach-mt8127/camera_isp.c:35:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/include/asm/io.h:104:19: note: expected 'const volatile void *' but argument is of type 'unsigned int'
+ static inline u32 __raw_readl(const volatile void __iomem *addr)
+                   ^
+In file included from arch/arm/mach-mt8127/camera_isp.c:27:0:
+include/linux/xlog.h:56:23: warning: passing argument 1 of '__raw_readl' makes pointer from integer without a cast [enabled by default]
+   static const struct xlog_record _xlog_rec =  \
+                       ^
+arch/arm/mach-mt8127/camera_isp.c:82:37: note: in expansion of macro 'xlog_printk'
+ #define LOG_DBG(format, args...)    xlog_printk(ANDROID_LOG_DEBUG  , "ISP", "[%s] " format, __FUNCTION__, ##args)
+                                     ^
+arch/arm/mach-mt8127/camera_isp.c:3915:13: note: in expansion of macro 'LOG_DBG'
+             LOG_DBG("(0x%08x,0x%08x),dbg(0x%08x, 0x%08x)",addr, ISP_RD32(addr),ISP_RD32(0xF5004160), ISP_RD32(0xF5004164));
+             ^
+In file included from include/linux/io.h:22:0,
+                 from arch/arm/mach-mt8127/include/mach/sync_write.h:6,
+                 from arch/arm/mach-mt8127/camera_isp.c:35:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/include/asm/io.h:104:19: note: expected 'const volatile void *' but argument is of type 'unsigned int'
+ static inline u32 __raw_readl(const volatile void __iomem *addr)
+                   ^
+arch/arm/mach-mt8127/camera_isp.c: In function 'ISP_probe':
+arch/arm/mach-mt8127/camera_isp.c:4942:5: warning: passing argument 2 of 'cmdqRegisterCallback' from incompatible pointer type [enabled by default]
+     cmdqRegisterCallback(cbISP, ISPRegDump ,MDPReset_Process);
+     ^
+In file included from arch/arm/mach-mt8127/camera_isp.c:43:0:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/drivers/misc/mediatek/dispsys/mt8127/ddp_cmdq.h:420:9: note: expected 'CMDQ_TIMEOUT_PTR' but argument is of type 'int (*)(int)'
+ int32_t cmdqRegisterCallback(int32_t          index,
+         ^
+arch/arm/mach-mt8127/camera_isp.c: At top level:
+arch/arm/mach-mt8127/camera_isp.c:5314:5: warning: initialization from incompatible pointer type [enabled by default]
+     .read = ISP_DumpRegToProc,
+     ^
+arch/arm/mach-mt8127/camera_isp.c:5314:5: warning: (near initialization for 'fcameraisp_proc_fops.read') [enabled by default]
+arch/arm/mach-mt8127/camera_isp.c:5315:5: warning: initialization from incompatible pointer type [enabled by default]
+     .write = ISP_RegDebug,
+     ^
+arch/arm/mach-mt8127/camera_isp.c:5315:5: warning: (near initialization for 'fcameraisp_proc_fops.write') [enabled by default]
+arch/arm/mach-mt8127/camera_isp.c:5318:5: warning: initialization from incompatible pointer type [enabled by default]
+     .read = CAMIO_DumpRegToProc,
+     ^
+arch/arm/mach-mt8127/camera_isp.c:5318:5: warning: (near initialization for 'fcameraio_proc_fops.read') [enabled by default]
+arch/arm/mach-mt8127/camera_isp.c:5319:5: warning: initialization from incompatible pointer type [enabled by default]
+     .write = CAMIO_RegDebug,
+     ^
+arch/arm/mach-mt8127/camera_isp.c:5319:5: warning: (near initialization for 'fcameraio_proc_fops.write') [enabled by default]
+arch/arm/mach-mt8127/camera_isp.c:5325:0: warning: "GPIO_BASE_ADDR" redefined [enabled by default]
+ #define GPIO_BASE_ADDR           0xF0005000
+ ^
+arch/arm/mach-mt8127/camera_isp.c:121:0: note: this is the location of the previous definition
+ #define GPIO_BASE_ADDR       0x10005000 //the same with the value in seninf_drv.cpp(chip-dependent)
+ ^
+arch/arm/mach-mt8127/camera_isp.c: In function 'setMCLKDrivingCurrent':
+arch/arm/mach-mt8127/camera_isp.c:5367:5: warning: passing argument 1 of '__raw_readl' makes pointer from integer without a cast [enabled by default]
+     DataTmp = ISP_RD32(GPIO_BASE_ADDR + Addr); 
+     ^
+In file included from include/linux/io.h:22:0,
+                 from arch/arm/mach-mt8127/include/mach/sync_write.h:6,
+                 from arch/arm/mach-mt8127/camera_isp.c:35:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/include/asm/io.h:104:19: note: expected 'const volatile void *' but argument is of type 'unsigned int'
+ static inline u32 __raw_readl(const volatile void __iomem *addr)
+                   ^
+arch/arm/mach-mt8127/camera_isp.c:5369:5: warning: passing argument 2 of '__raw_writel' makes pointer from integer without a cast [enabled by default]
+     ISP_WR32(GPIO_BASE_ADDR + Addr,Data );
+     ^
+In file included from include/linux/io.h:22:0,
+                 from arch/arm/mach-mt8127/include/mach/sync_write.h:6,
+                 from arch/arm/mach-mt8127/camera_isp.c:35:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/include/asm/io.h:88:20: note: expected 'volatile void *' but argument is of type 'unsigned int'
+ static inline void __raw_writel(u32 val, volatile void __iomem *addr)
+                    ^
+arch/arm/mach-mt8127/camera_isp.c:5371:5: warning: passing argument 1 of '__raw_readl' makes pointer from integer without a cast [enabled by default]
+     DataTmp = ISP_RD32(GPIO_BASE_ADDR + Addr); 
+     ^
+In file included from include/linux/io.h:22:0,
+                 from arch/arm/mach-mt8127/include/mach/sync_write.h:6,
+                 from arch/arm/mach-mt8127/camera_isp.c:35:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/include/asm/io.h:104:19: note: expected 'const volatile void *' but argument is of type 'unsigned int'
+ static inline u32 __raw_readl(const volatile void __iomem *addr)
+                   ^
+arch/arm/mach-mt8127/camera_isp.c:5373:5: warning: passing argument 2 of '__raw_writel' makes pointer from integer without a cast [enabled by default]
+     ISP_WR32(GPIO_BASE_ADDR + Addr, Data);
+     ^
+In file included from include/linux/io.h:22:0,
+                 from arch/arm/mach-mt8127/include/mach/sync_write.h:6,
+                 from arch/arm/mach-mt8127/camera_isp.c:35:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/include/asm/io.h:88:20: note: expected 'volatile void *' but argument is of type 'unsigned int'
+ static inline void __raw_writel(u32 val, volatile void __iomem *addr)
+                    ^
+In file included from arch/arm/mach-mt8127/camera_isp.c:27:0:
+include/linux/xlog.h:56:23: warning: passing argument 1 of '__raw_readl' makes pointer from integer without a cast [enabled by default]
+   static const struct xlog_record _xlog_rec =  \
+                       ^
+arch/arm/mach-mt8127/camera_isp.c:87:42: note: in expansion of macro 'xlog_printk'
+ #define LOG_GPIO_REG(format, args...)    xlog_printk(ANDROID_LOG_ERROR  , "CAM", "[%s ]: " format, __FUNCTION__, ##args)
+                                          ^
+arch/arm/mach-mt8127/camera_isp.c:5375:5: note: in expansion of macro 'LOG_GPIO_REG'
+     LOG_GPIO_REG("Write => Addr: 0x%08X, Write Data: 0x%08X. Read Data: 0x%08X.", GPIO_BASE_ADDR + Addr, Data, ioread32(GPIO_BASE_ADDR + Addr));
+     ^
+In file included from include/linux/io.h:22:0,
+                 from arch/arm/mach-mt8127/include/mach/sync_write.h:6,
+                 from arch/arm/mach-mt8127/camera_isp.c:35:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/include/asm/io.h:104:19: note: expected 'const volatile void *' but argument is of type 'unsigned int'
+ static inline u32 __raw_readl(const volatile void __iomem *addr)
+                   ^
+arch/arm/mach-mt8127/camera_isp.c: In function 'CAM_CLK_RegDebug':
+arch/arm/mach-mt8127/camera_isp.c:5391:13: warning: unused variable 'DataTmp' [-Wunused-variable]
+     MUINT32 DataTmp = 0;
+             ^
+arch/arm/mach-mt8127/camera_isp.c:5389:13: warning: unused variable 'Addr' [-Wunused-variable]
+     MUINT32 Addr = 0;
+             ^
+arch/arm/mach-mt8127/camera_isp.c: In function 'ISP_Init':
+arch/arm/mach-mt8127/camera_isp.c:5465:29: warning: unused variable 'pEntry' [-Wunused-variable]
+     struct proc_dir_entry*  pEntry;
+                             ^
+arch/arm/mach-mt8127/camera_isp.c: At top level:
+arch/arm/mach-mt8127/camera_isp.c:5327:15: warning: 'CAM_CLK_DumpRegToProc' defined but not used [-Wunused-function]
+ static MINT32 CAM_CLK_DumpRegToProc(
+               ^
+arch/arm/mach-mt8127/camera_isp.c:5381:16: warning: 'CAM_CLK_RegDebug' defined but not used [-Wunused-function]
+ static MINT32  CAM_CLK_RegDebug(
+                ^
+  CC      arch/arm/kernel/perf_event_cpu.o
+  CC      mm/mempool.o
+  CC      kernel/itimer.o
+  CC      arch/arm/kernel/topology.o
+  CC      mm/oom_kill.o
+  CC      arch/arm/kernel/io.o
+  AS      arch/arm/kernel/hyp-stub.o
+  AS      arch/arm/kernel/head.o
+  HZFILE  kernel/hz.bc
+  CC      kernel/softirq.o
+  LDS     arch/arm/kernel/vmlinux.lds
+  LD      arch/arm/kernel/built-in.o
+  CC      fs/open.o
+  CC      mm/fadvise.o
+  CC      kernel/resource.o
+  CC      mm/maccess.o
+  CC      fs/read_write.o
+  CC      mm/page_alloc.o
+  CC      arch/arm/mach-mt8127/camera_sysram.o
+  CC      kernel/sysctl.o
+arch/arm/mach-mt8127/camera_sysram.c:1396:2: warning: initialization from incompatible pointer type [enabled by default]
+  .read = SYSRAM_DumpLayoutToProc,
+  ^
+arch/arm/mach-mt8127/camera_sysram.c:1396:2: warning: (near initialization for 'fsysram_proc_fops.read') [enabled by default]
+arch/arm/mach-mt8127/camera_sysram.c:1400:2: warning: initialization from incompatible pointer type [enabled by default]
+  .read = SYSRAM_ReadFlag,
+  ^
+arch/arm/mach-mt8127/camera_sysram.c:1400:2: warning: (near initialization for 'fsysram_flag_proc_fops.read') [enabled by default]
+arch/arm/mach-mt8127/camera_sysram.c:1401:2: warning: initialization from incompatible pointer type [enabled by default]
+  .write = SYSRAM_WriteFlag,
+  ^
+arch/arm/mach-mt8127/camera_sysram.c:1401:2: warning: (near initialization for 'fsysram_flag_proc_fops.write') [enabled by default]
+arch/arm/mach-mt8127/camera_sysram.c: In function 'SYSRAM_Init':
+arch/arm/mach-mt8127/camera_sysram.c:1407:28: warning: unused variable 'pEntry' [-Wunused-variable]
+     struct proc_dir_entry *pEntry;
+                            ^
+  CC      fs/file_table.o
+  CC      arch/arm/mach-mt8127/camera_pipe_mgr.o
+  CC      fs/super.o
+  CC      kernel/sysctl_binary.o
+  CC      arch/arm/mach-mt8127/mt_pm_ldo.o
+  CC      kernel/capability.o
+  CC      fs/char_dev.o
+  CC      arch/arm/mach-mt8127/innercache.o
+  CC      mm/page-writeback.o
+  CC      arch/arm/mach-mt8127/mt_l2c.o
+  CC      kernel/ptrace.o
+  CC      fs/stat.o
+  CC      arch/arm/mach-mt8127/mt_spm.o
+  CC      fs/exec.o
+  CC      arch/arm/mach-mt8127/mt_spm_sleep.o
+  CC      kernel/timer.o
+  CC      mm/readahead.o
+  CC      arch/arm/mach-mt8127/mt_spm_mtcmos.o
+  CC      mm/swap.o
+  CC      fs/pipe.o
+  CC      arch/arm/mach-mt8127/mt_sleep.o
+mm/swap.c: In function 'swap_setup':
+mm/swap.c:913:16: warning: unused variable 'megs' [-Wunused-variable]
+  unsigned long megs = totalram_pages >> (20 - PAGE_SHIFT);
+                ^
+In file included from include/mach/mt_gpio.h:15:0,
+                 from arch/arm/mach-mt8127/mt_sleep.c:15:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+  CC      arch/arm/mach-mt8127/mt_cpufreq.o
+  CC      mm/truncate.o
+  CC      kernel/user.o
+  CC      fs/namei.o
+  CC      kernel/signal.o
+  CC      mm/vmscan.o
+  CC      arch/arm/mach-mt8127/mt_cpu_ss.o
+  CC      arch/arm/mach-mt8127/mt_emifreq.o
+  CC      arch/arm/mach-mt8127/mt_dormant.o
+  CC      fs/fcntl.o
+  AS      arch/arm/mach-mt8127/cpu_dormant.o
+  CC      arch/arm/mach-mt8127/mt_dcm.o
+  CC      fs/ioctl.o
+  CC      kernel/sys.o
+  CC      arch/arm/mach-mt8127/mt_idle.o
+  CC      mm/shmem.o
+  CC      fs/readdir.o
+  CC      arch/arm/mach-mt8127/mt_clkmgr_common.o
+  CC      arch/arm/mach-mt8127/mt_clkmgr.o
+  CC      fs/select.o
+  CC      kernel/kmod.o
+  CC      fs/dcache.o
+  CC      kernel/workqueue.o
+  CC      mm/util.o
+  CC      arch/arm/mach-mt8127/sbchk_base.o
+  CC      mm/mmzone.o
+  CC      mm/vmstat.o
+  CC      arch/arm/mach-mt8127/mtk_ccci_helper.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from arch/arm/mach-mt8127/mtk_ccci_helper.c:20:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+arch/arm/mach-mt8127/mtk_ccci_helper.c:1503:19: warning: 'ccci_helper_init' defined but not used [-Wunused-function]
+ static int __init ccci_helper_init(void)
+                   ^
+  CC      arch/arm/mach-mt8127/mtk_eemcs_helper.o
+  CC      fs/inode.o
+  CC      mm/backing-dev.o
+  CC      arch/arm/mach-mt8127/mt_ptp.o
+  CC      kernel/pid.o
+  CC      fs/attr.o
+  CC      mm/mm_init.o
+  CC      kernel/task_work.o
+  CC      arch/arm/mach-mt8127/mssv.o
+  CC      mm/mmu_context.o
+  CC      fs/bad_inode.o
+  CC      kernel/rcupdate.o
+  CC      arch/arm/mach-mt8127/cpu_hibernate.o
+  CC      mm/percpu.o
+  CC      fs/file.o
+  CC      arch/arm/mach-mt8127/swsusp.o
+  CC      kernel/extable.o
+  CC      arch/arm/mach-mt8127/hq8127_tb_b2b_l/accelerometer/KXTJ2_1009/cust_acc.o
+  LD      arch/arm/mach-mt8127/hq8127_tb_b2b_l/accelerometer/KXTJ2_1009/built-in.o
+  CC      arch/arm/mach-mt8127/hq8127_tb_b2b_l/accelerometer/bma2xx_new/cust_acc.o
+  CC      kernel/params.o
+  LD      arch/arm/mach-mt8127/hq8127_tb_b2b_l/accelerometer/bma2xx_new/built-in.o
+  CC      arch/arm/mach-mt8127/hq8127_tb_b2b_l/cam_cal/dummy_cam_cal.o
+  CC      fs/filesystems.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from /home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/camera/camera/kd_camera_hw.h:5,
+                 from arch/arm/mach-mt8127/hq8127_tb_b2b_l/cam_cal/dummy_cam_cal.c:14:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+  CC      mm/slab_common.o
+  CC      kernel/posix-timers.o
+  CC      fs/namespace.o
+  LD      arch/arm/mach-mt8127/hq8127_tb_b2b_l/cam_cal/built-in.o
+  CC      arch/arm/mach-mt8127/hq8127_tb_b2b_l/camera/camera/dummyds.o
+  CC      arch/arm/mach-mt8127/hq8127_tb_b2b_l/camera/camera/kd_camera_hw.o
+  CC      mm/compaction.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from arch/arm/mach-mt8127/hq8127_tb_b2b_l/camera/camera/kd_camera_hw.h:5,
+                 from arch/arm/mach-mt8127/hq8127_tb_b2b_l/camera/camera/kd_camera_hw.c:12:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+arch/arm/mach-mt8127/hq8127_tb_b2b_l/camera/camera/kd_camera_hw.c: In function 'kdCISModulePowerOn':
+arch/arm/mach-mt8127/hq8127_tb_b2b_l/camera/camera/kd_camera_hw.c:539:1: warning: label '_kdCISModulePowerOn_exit_' defined but not used [-Wunused-label]
+ _kdCISModulePowerOn_exit_:
+ ^
+  CC      kernel/kthread.o
+  LD      arch/arm/mach-mt8127/hq8127_tb_b2b_l/camera/camera/built-in.o
+  CC      arch/arm/mach-mt8127/hq8127_tb_b2b_l/core/board.o
+  CC      kernel/wait.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from arch/arm/mach-mt8127/hq8127_tb_b2b_l/core/board.c:27:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+  LD      arch/arm/mach-mt8127/hq8127_tb_b2b_l/core/built-in.o
+  CC      arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/pmic_drv.o
+  CC      mm/balloon_compaction.o
+  LD      arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/built-in.o
+  CC      arch/arm/mach-mt8127/hq8127_tb_b2b_l/eeprom/dummy_eeprom.o
+  CC      fs/seq_file.o
+  CC      kernel/sys_ni.o
+  CC      mm/interval_tree.o
+  CC      kernel/posix-cpu-timers.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from /home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/camera/camera/kd_camera_hw.h:5,
+                 from arch/arm/mach-mt8127/hq8127_tb_b2b_l/eeprom/dummy_eeprom.c:14:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+  LD      arch/arm/mach-mt8127/hq8127_tb_b2b_l/eeprom/built-in.o
+  CC      arch/arm/mach-mt8127/hq8127_tb_b2b_l/flashlight/constant_flashlight/leds_strobe.o
+  CC      fs/xattr.o
+  CC      mm/fremap.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from /home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/camera/camera/kd_camera_hw.h:5,
+                 from arch/arm/mach-mt8127/hq8127_tb_b2b_l/flashlight/constant_flashlight/leds_strobe.c:20:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+arch/arm/mach-mt8127/hq8127_tb_b2b_l/flashlight/constant_flashlight/leds_strobe.c:378:1: warning: initialization from incompatible pointer type [enabled by default]
+ };
+ ^
+arch/arm/mach-mt8127/hq8127_tb_b2b_l/flashlight/constant_flashlight/leds_strobe.c:378:1: warning: (near initialization for 'constantFlashlightFunc.flashlight_ioctl') [enabled by default]
+  LD      arch/arm/mach-mt8127/hq8127_tb_b2b_l/flashlight/constant_flashlight/built-in.o
+  CC      arch/arm/mach-mt8127/hq8127_tb_b2b_l/hdmi/hdmi_cust.o
+In file included from arch/arm/mach-mt8127/hq8127_tb_b2b_l/hdmi/hdmi_cust.c:33:0:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+In file included from arch/arm/mach-mt8127/hq8127_tb_b2b_l/hdmi/hdmi_cust.c:34:0:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/hdmi/hdmi_cust.h:53:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ void ChangeGPIOToI2S();
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/hdmi/hdmi_cust.h:54:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ void ChangeI2SToGPIO();
+ ^
+  CC      kernel/mutex.o
+arch/arm/mach-mt8127/hq8127_tb_b2b_l/hdmi/hdmi_cust.c:47:13: warning: 'cust_power_on' defined but not used [-Wunused-variable]
+ static bool cust_power_on = false;
+             ^
+  CC      mm/highmem.o
+  LD      arch/arm/mach-mt8127/hq8127_tb_b2b_l/hdmi/built-in.o
+  CC      arch/arm/mach-mt8127/hq8127_tb_b2b_l/headset/accdet_custom.o
+  LD      arch/arm/mach-mt8127/hq8127_tb_b2b_l/headset/built-in.o
+  CC      arch/arm/mach-mt8127/hq8127_tb_b2b_l/keypad/mtk_kpd_bkl.o
+  LD      arch/arm/mach-mt8127/hq8127_tb_b2b_l/keypad/built-in.o
+  CC      arch/arm/mach-mt8127/hq8127_tb_b2b_l/leds/mt65xx/cust_leds.o
+  CC      fs/libfs.o
+  CC      kernel/hrtimer.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from arch/arm/mach-mt8127/include/mach/mt_pwm_hal.h:27,
+                 from include/mach/mt_pwm.h:25,
+                 from arch/arm/mach-mt8127/hq8127_tb_b2b_l/leds/mt65xx/cust_leds.c:3:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+  CC      mm/madvise.o
+  LD      arch/arm/mach-mt8127/hq8127_tb_b2b_l/leds/mt65xx/built-in.o
+  LD      arch/arm/mach-mt8127/hq8127_tb_b2b_l/leds/built-in.o
+  CC      arch/arm/mach-mt8127/hq8127_tb_b2b_l/lens/dummy_lens.o
+  LD      arch/arm/mach-mt8127/hq8127_tb_b2b_l/lens/built-in.o
+  CC      arch/arm/mach-mt8127/hq8127_tb_b2b_l/sound/yusu_android_speaker.o
+  CC      mm/memory.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from arch/arm/mach-mt8127/hq8127_tb_b2b_l/sound/yusu_android_speaker.c:28:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+  CC      fs/fs-writeback.o
+  LD      arch/arm/mach-mt8127/hq8127_tb_b2b_l/sound/built-in.o
+  CC      arch/arm/mach-mt8127/hq8127_tb_b2b_l/vibrator/cust_vibrator.o
+  CC      kernel/rwsem.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from /home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/vibrator/cust_vibrator.h:6,
+                 from arch/arm/mach-mt8127/hq8127_tb_b2b_l/vibrator/cust_vibrator.c:1:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+  CC      kernel/nsproxy.o
+  LD      arch/arm/mach-mt8127/hq8127_tb_b2b_l/vibrator/built-in.o
+  LD      arch/arm/mach-mt8127/hq8127_tb_b2b_l/built-in.o
+  LD      arch/arm/mach-mt8127/built-in.o
+  CC      ipc/util.o
+  CC      kernel/srcu.o
+  CC      ipc/msgutil.o
+  CC      kernel/semaphore.o
+  CC      ipc/msg.o
+  CC      kernel/notifier.o
+  CC      mm/mincore.o
+  CC      fs/pnode.o
+  CC      kernel/ksysfs.o
+  CC      mm/mlock.o
+  CC      ipc/sem.o
+  CC      fs/splice.o
+  CC      kernel/cred.o
+  CC      mm/mmap.o
+  CC      kernel/async.o
+  CC      kernel/range.o
+  CC      kernel/groups.o
+  CC      ipc/shm.o
+  CC      fs/sync.o
+  CC      kernel/lglock.o
+  CC      fs/utimes.o
+  CC      kernel/smpboot.o
+  CC      mm/mprotect.o
+  CC      ipc/ipcns_notifier.o
+  CC      fs/stack.o
+  CC      kernel/cpu/idle.o
+  CC      ipc/syscall.o
+  CC      fs/fs_struct.o
+  CC      ipc/ipc_sysctl.o
+  CC      mm/mremap.o
+  LD      ipc/built-in.o
+  CC      security/commoncap.o
+  LD      kernel/cpu/built-in.o
+  CC      kernel/events/core.o
+  CC      fs/statfs.o
+  CC      mm/msync.o
+  CC      security/min_addr.o
+  CC      fs/buffer.o
+  CC      security/security.o
+  CC      mm/rmap.o
+  CC      security/capability.o
+  CC      mm/vmalloc.o
+  GEN     security/selinux/flask.h security/selinux/av_permissions.h
+  CC      security/selinux/avc.o
+  CC      fs/bio.o
+  CC      security/selinux/hooks.o
+  CC      mm/pagewalk.o
+  CC      kernel/events/ring_buffer.o
+  CC      mm/pgtable-generic.o
+  CC      fs/block_dev.o
+  CC      kernel/events/callchain.o
+  CC      mm/process_vm_access.o
+  CC      kernel/events/hw_breakpoint.o
+  CC      mm/init-mm.o
+  CC      mm/bootmem.o
+  LD      kernel/events/built-in.o
+  CC      kernel/irq/irqdesc.o
+  CC      fs/direct-io.o
+  CC      mm/memblock.o
+  CC      kernel/irq/handle.o
+  CC      security/selinux/selinuxfs.o
+  CC      kernel/irq/manage.o
+  CC      mm/bounce.o
+  CC      mm/page_io.o
+  CC      kernel/irq/spurious.o
+  CC      fs/mpage.o
+  CC      security/selinux/netlink.o
+  CC      mm/swap_state.o
+  CC      kernel/irq/resend.o
+  CC      kernel/irq/chip.o
+  CC      fs/ioprio.o
+  CC      mm/swapfile.o
+  CC      security/selinux/nlmsgtab.o
+  CC      kernel/irq/dummychip.o
+  CC      fs/proc_namespace.o
+  CC      kernel/irq/devres.o
+  CC      security/selinux/netif.o
+  CC      kernel/irq/autoprobe.o
+  CC      fs/configfs/inode.o
+  CC      kernel/irq/irqdomain.o
+  CC      security/selinux/netnode.o
+  CC      kernel/irq/proc.o
+  CC      fs/configfs/file.o
+  CC      fs/configfs/dir.o
+  CC      kernel/irq/pm.o
+  CC      security/selinux/netport.o
+  CC      mm/dmapool.o
+  LD      kernel/irq/built-in.o
+  CC      kernel/power/tuxonice_builtin.o
+  CC      mm/slub.o
+  CC      security/selinux/exports.o
+  CC      fs/configfs/symlink.o
+  CC      security/selinux/ss/ebitmap.o
+  CC      kernel/power/tuxonice_bio_core.o
+  CC      fs/configfs/mount.o
+  CC      fs/configfs/item.o
+  CC      security/selinux/ss/hashtab.o
+  LD      fs/configfs/configfs.o
+  LD      fs/configfs/built-in.o
+  CC      fs/debugfs/inode.o
+  CC      kernel/power/tuxonice_bio_chains.o
+  CC      mm/migrate.o
+  CC      security/selinux/ss/symtab.o
+  CC      security/selinux/ss/sidtab.o
+  CC      fs/debugfs/file.o
+  CC      security/selinux/ss/avtab.o
+  LD      mm/built-in.o
+  CC      kernel/power/tuxonice_bio_signature.o
+  LD      fs/debugfs/debugfs.o
+  LD      fs/debugfs/built-in.o
+  CC      fs/devpts/inode.o
+  CC      crypto/api.o
+  CC      security/selinux/ss/policydb.o
+  CC      kernel/power/tuxonice_modules.o
+  LD      fs/devpts/devpts.o
+  CC      crypto/cipher.o
+  LD      fs/devpts/built-in.o
+  LD      fs/exofs/built-in.o
+  CC      fs/ext3/balloc.o
+  CC      kernel/power/tuxonice_alloc.o
+  CC      crypto/compress.o
+  CC      crypto/algapi.o
+  CC      kernel/power/tuxonice_sysfs.o
+  CC      kernel/power/tuxonice_highlevel.o
+  CC      fs/ext3/bitmap.o
+  CC      fs/ext3/dir.o
+  CC      crypto/scatterwalk.o
+  CC      security/selinux/ss/services.o
+  CC      kernel/power/tuxonice_io.o
+  CC      crypto/proc.o
+  CC      fs/ext3/file.o
+  CC      fs/ext3/fsync.o
+  CC      crypto/ablkcipher.o
+  CC      fs/ext3/ialloc.o
+  CC      security/selinux/ss/conditional.o
+  CC      crypto/blkcipher.o
+  CC      kernel/power/tuxonice_pagedir.o
+  CC      fs/ext3/inode.o
+  CC      kernel/power/tuxonice_prepare_image.o
+  CC      security/selinux/ss/mls.o
+  CC      crypto/ahash.o
+  CC      security/selinux/ss/status.o
+  CC      crypto/shash.o
+  CC      kernel/power/tuxonice_extent.o
+  LD      security/selinux/selinux.o
+  LD      security/selinux/built-in.o
+  CC      security/lsm_audit.o
+  CC      kernel/power/tuxonice_pageflags.o
+  CC      kernel/power/tuxonice_ui.o
+  CC      fs/ext3/ioctl.o
+  CC      crypto/algboss.o
+  LD      security/built-in.o
+  CC      kernel/power/tuxonice_power_off.o
+  CC      fs/ext3/namei.o
+  CC      block/elevator.o
+  CC      crypto/testmgr.o
+  CC      kernel/power/tuxonice_atomic_copy.o
+  CC      crypto/crypto_wq.o
+  LD      crypto/crypto_algapi.o
+  CC      crypto/aead.o
+  CC      kernel/power/tuxonice_storage.o
+  CC      block/blk-core.o
+  CC      fs/ext3/super.o
+  CC      kernel/power/tuxonice_netlink.o
+  LD      crypto/crypto_blkcipher.o
+  CC      crypto/chainiv.o
+  CC      crypto/eseqiv.o
+  CC      kernel/power/tuxonice_compress.o
+  LD      crypto/crypto_hash.o
+  CC      crypto/pcompress.o
+  LD      kernel/power/tuxonice_bio.o
+  CC      kernel/power/tuxonice_swap.o
+  LD      crypto/cryptomgr.o
+  CC      crypto/hmac.o
+  CC      kernel/power/tuxonice_file.o
+  CC      block/blk-tag.o
+  CC      crypto/md5.o
+  CC      kernel/power/qos.o
+  CC      crypto/sha1_generic.o
+  CC      fs/ext3/symlink.o
+  CC      block/blk-sysfs.o
+  CC      crypto/sha256_generic.o
+  CC      kernel/power/main.o
+  CC      fs/ext3/hash.o
+  CC      block/blk-flush.o
+  CC      kernel/power/process.o
+  CC      fs/ext3/resize.o
+  CC      crypto/ecb.o
+  CC      block/blk-settings.o
+  CC      kernel/power/suspend.o
+  CC      crypto/cbc.o
+  CC      block/blk-ioc.o
+  CC      crypto/des_generic.o
+  CC      fs/ext3/ext3_jbd.o
+  CC      kernel/power/suspend_test.o
+  CC      fs/ext3/xattr.o
+  CC      block/blk-map.o
+  CC      kernel/power/hibernate.o
+  CC      block/blk-exec.o
+  CC      crypto/twofish_generic.o
+  CC      fs/ext3/xattr_user.o
+  CC      kernel/power/snapshot.o
+  CC      block/blk-merge.o
+  CC      crypto/twofish_common.o
+  CC      fs/ext3/xattr_trusted.o
+  CC      fs/ext3/acl.o
+  CC      block/blk-softirq.o
+  CC      crypto/aes_generic.o
+  CC      block/blk-timeout.o
+  CC      kernel/power/swap.o
+  LD      fs/ext3/ext3.o
+  LD      fs/ext3/built-in.o
+  CC      fs/ext4/balloc.o
+  CC      block/blk-iopoll.o
+  CC      kernel/power/user.o
+  CC      block/blk-lib.o
+  CC      crypto/arc4.o
+  CC      crypto/deflate.o
+  CC      fs/ext4/bitmap.o
+  CC      kernel/power/block_io.o
+  CC      block/ioctl.o
+  CC      crypto/crc32c.o
+  CC      kernel/power/earlysuspend.o
+  CC      fs/ext4/dir.o
+  CC      crypto/authenc.o
+  CC      block/genhd.o
+  CC      kernel/power/autosleep.o
+  CC      fs/ext4/file.o
+  CC      kernel/power/fbearlysuspend.o
+  CC      crypto/authencesn.o
+  CC      kernel/power/wakelock.o
+  CC      fs/ext4/fsync.o
+  CC      block/scsi_ioctl.o
+  CC      kernel/power/poweroff.o
+  CC      crypto/lzo.o
+  CC      kernel/power/wakeup_reason.o
+  CC      fs/ext4/ialloc.o
+  CC      crypto/rng.o
+  CC      kernel/power/sbsuspend.o
+  CC      block/uuid.o
+  CC      crypto/krng.o
+  LD      kernel/power/tuxonice_core.o
+  LD      kernel/power/built-in.o
+  LD      crypto/crypto.o
+  LD      crypto/built-in.o
+  CC      kernel/sched/core.o
+  CC      drivers/amba/bus.o
+  CC      block/partition-generic.o
+  LD      drivers/amba/built-in.o
+  LD      drivers/auxdisplay/built-in.o
+  CC      drivers/base/core.o
+  CC      fs/ext4/inode.o
+  CC      block/partitions/check.o
+  CC      block/partitions/msdos.o
+  CC      drivers/base/bus.o
+  CC      block/partitions/efi.o
+  CC      drivers/base/dd.o
+  LD      block/partitions/built-in.o
+  CC      block/noop-iosched.o
+  CC      drivers/base/syscore.o
+  CC      drivers/base/driver.o
+  CC      block/deadline-iosched.o
+  CC      drivers/base/class.o
+  CC      block/cfq-iosched.o
+  CC      fs/ext4/page-io.o
+  CC      drivers/base/platform.o
+  CC      kernel/sched/clock.o
+  CC      kernel/sched/cputime.o
+  CC      kernel/sched/idle_task.o
+  CC      drivers/base/cpu.o
+  CC      fs/ext4/ioctl.o
+  CC      drivers/base/firmware.o
+  CC      kernel/sched/fair.o
+  CC      drivers/base/init.o
+  CC      drivers/base/map.o
+  CC      fs/ext4/namei.o
+  CC      drivers/base/devres.o
+  LD      block/built-in.o
+  CC      kernel/time/timekeeping.o
+  CC      drivers/base/attribute_container.o
+  CC      drivers/base/transport_class.o
+  CC      drivers/base/topology.o
+  CC      drivers/base/power/sysfs.o
+  CC      kernel/time/ntp.o
+  CC      drivers/base/power/generic_ops.o
+  CC      fs/ext4/super.o
+  CC      drivers/base/power/common.o
+  CC      kernel/time/clocksource.o
+  CC      drivers/base/power/qos.o
+  CC      kernel/time/jiffies.o
+  CC      drivers/base/power/main.o
+  CC      kernel/time/timer_list.o
+  CC      kernel/sched/rt.o
+  CC      kernel/time/timeconv.o
+  CC      kernel/time/posix-clock.o
+  CC      drivers/base/power/wakeup.o
+  CC      kernel/time/alarmtimer.o
+  LD      drivers/base/power/built-in.o
+  CC      drivers/base/dma-mapping.o
+  CC      kernel/sched/stop_task.o
+  CC      drivers/base/dma-coherent.o
+  CC      kernel/sched/cpupri.o
+  CC      kernel/time/clockevents.o
+  CC      drivers/base/dma-buf.o
+  CC      kernel/sched/stats.o
+  CC      kernel/time/tick-common.o
+  CC      kernel/sched/debug.o
+  CC      drivers/base/firmware_class.o
+  CC      kernel/time/tick-broadcast.o
+  CC      kernel/time/sched_clock.o
+kernel/time/sched_clock.c: In function 'sched_clock':
+kernel/time/sched_clock.c:65:16: warning: unused variable 'seq' [-Wunused-variable]
+  unsigned long seq;
+                ^
+  LD      drivers/base/built-in.o
+  CC      drivers/block/loop.o
+  CC      kernel/time/tick-oneshot.o
+  CC      kernel/time/tick-sched.o
+  CC      kernel/sched/cpuacct.o
+  LD      drivers/block/built-in.o
+  LD      drivers/bus/built-in.o
+  LD      drivers/cdrom/built-in.o
+  CC      drivers/char/mem.o
+  LD      kernel/time/built-in.o
+  CC      kernel/trace/trace_clock.o
+  LD      kernel/sched/built-in.o
+  CC      sound/sound_core.o
+  CC      kernel/trace/ring_buffer.o
+  CC      drivers/char/random.o
+  LD      sound/arm/built-in.o
+  LD      sound/atmel/built-in.o
+  CC      sound/core/hwdep.o
+  CC      sound/core/memalloc.o
+  CC      drivers/char/misc.o
+  CC      fs/ext4/symlink.o
+  CC      sound/core/pcm.o
+  LD      drivers/char/built-in.o
+  LD      drivers/clk/built-in.o
+  LD      drivers/clocksource/built-in.o
+  CC      drivers/cpufreq/cpufreq.o
+  CC      kernel/trace/trace.o
+  CC      fs/ext4/hash.o
+  CC      fs/ext4/resize.o
+  CC      sound/core/pcm_native.o
+  CC      drivers/cpufreq/cpufreq_stats.o
+  CC      drivers/cpufreq/cpufreq_performance.o
+  CC      drivers/cpufreq/cpufreq_powersave.o
+  CC      drivers/cpufreq/cpufreq_userspace.o
+  CC      fs/ext4/extents.o
+  CC      drivers/cpufreq/cpufreq_hotplug.o
+  CC      kernel/trace/trace_output.o
+  CC      sound/core/pcm_lib.o
+  CC      drivers/cpufreq/cpufreq_governor.o
+  CC      kernel/trace/trace_stat.o
+  CC      sound/core/pcm_timer.o
+  CC      drivers/cpufreq/freq_table.o
+  CC      kernel/trace/trace_printk.o
+  CC      sound/core/pcm_misc.o
+  LD      drivers/cpufreq/built-in.o
+  LD      drivers/crypto/built-in.o
+  LD      drivers/firewire/built-in.o
+  LD      drivers/firmware/built-in.o
+  CC      drivers/gpio/devres.o
+  CC      sound/core/pcm_memory.o
+  CC      kernel/trace/trace_sched_switch.o
+  CC      fs/ext4/ext4_jbd2.o
+  CC      drivers/gpio/gpiolib.o
+  CC      sound/core/rawmidi.o
+  CC      kernel/trace/trace_nop.o
+  CC      fs/ext4/migrate.o
+  CC      kernel/trace/blktrace.o
+  LD      drivers/gpio/built-in.o
+  LD      drivers/gpu/drm/i2c/built-in.o
+  LD      drivers/gpu/drm/built-in.o
+  LD      drivers/gpu/vga/built-in.o
+  LD      drivers/gpu/built-in.o
+  CC      drivers/hid/hid-lg.o
+  CC      kernel/trace/trace_events.o
+  CC      sound/core/timer.o
+  CC      fs/ext4/mballoc.o
+  CC      drivers/hid/hid-debug.o
+  CC      drivers/hid/hid-core.o
+  CC      kernel/trace/trace_export.o
+  CC      sound/core/sound.o
+  CC      kernel/trace/trace_event_perf.o
+  CC      sound/core/init.o
+  CC      kernel/trace/trace_events_filter.o
+  CC      drivers/hid/hid-input.o
+  CC      sound/core/memory.o
+  CC      sound/core/info.o
+  CC      fs/ext4/block_validity.o
+  CC      kernel/trace/power-traces.o
+  CC      sound/core/control.o
+  CC      fs/ext4/move_extent.o
+  CC      drivers/hid/uhid.o
+  LD      kernel/trace/built-in.o
+  CC      kernel/freezer.o
+  CC      drivers/hid/hid-generic.o
+  CC      sound/core/misc.o
+  CC      kernel/profile.o
+  CC      drivers/hid/hid-a4tech.o
+  CC      sound/core/device.o
+  CC      fs/ext4/mmp.o
+  CC      drivers/hid/hid-apple.o
+  CC      sound/core/sound_oss.o
+  CC      kernel/stacktrace.o
+  CC      kernel/futex.o
+  CC      drivers/hid/hid-belkin.o
+  CC      sound/core/info_oss.o
+  CC      fs/ext4/indirect.o
+  CC      drivers/hid/hid-cherry.o
+  CC      sound/core/oss/pcm_oss.o
+  CC      drivers/hid/hid-chicony.o
+  CC      drivers/hid/hid-cypress.o
+  CC      drivers/hid/hid-dr.o
+  CC      fs/ext4/extents_status.o
+  CC      drivers/hid/hid-ezkey.o
+  CC      kernel/rtmutex.o
+  CC      drivers/hid/hid-gyration.o
+  CC      drivers/hid/hid-kensington.o
+  CC      kernel/smp.o
+  LD      sound/core/oss/snd-pcm-oss.o
+  LD      sound/core/oss/built-in.o
+  LD      sound/core/snd.o
+  LD      sound/core/snd-hwdep.o
+  LD      sound/core/snd-timer.o
+  LD      sound/core/snd-pcm.o
+  LD      sound/core/snd-page-alloc.o
+  LD      sound/core/snd-rawmidi.o
+  LD      sound/core/built-in.o
+  CC      fs/ext4/xattr.o
+  LD      sound/drivers/mpu401/built-in.o
+  LD      sound/drivers/opl3/built-in.o
+  LD      sound/drivers/opl4/built-in.o
+  LD      sound/drivers/pcsp/built-in.o
+  CC      drivers/hid/hid-kye.o
+  LD      sound/drivers/vx/built-in.o
+  LD      sound/drivers/built-in.o
+  LD      sound/firewire/built-in.o
+  LD      sound/i2c/other/built-in.o
+  LD      sound/i2c/built-in.o
+  LD      sound/isa/ad1816a/built-in.o
+  LD      sound/isa/ad1848/built-in.o
+  LD      sound/isa/cs423x/built-in.o
+  LD      sound/isa/es1688/built-in.o
+  LD      sound/isa/galaxy/built-in.o
+  LD      sound/isa/gus/built-in.o
+  LD      drivers/hid/hid-logitech.o
+  LD      sound/isa/msnd/built-in.o
+  CC      drivers/hid/hid-microsoft.o
+  LD      sound/isa/opti9xx/built-in.o
+  LD      sound/isa/sb/built-in.o
+  CC      kernel/spinlock.o
+  LD      sound/isa/wavefront/built-in.o
+  LD      sound/isa/wss/built-in.o
+  LD      sound/isa/built-in.o
+  LD      sound/mips/built-in.o
+  LD      sound/parisc/built-in.o
+  LD      sound/pci/ac97/built-in.o
+  LD      sound/pci/ali5451/built-in.o
+  LD      sound/pci/asihpi/built-in.o
+  LD      sound/pci/au88x0/built-in.o
+  LD      sound/pci/aw2/built-in.o
+  LD      sound/pci/ca0106/built-in.o
+  CC      drivers/hid/hid-monterey.o
+  LD      sound/pci/cs46xx/built-in.o
+  LD      sound/pci/cs5535audio/built-in.o
+  LD      sound/pci/ctxfi/built-in.o
+  CC      kernel/uid16.o
+  LD      sound/pci/echoaudio/built-in.o
+  LD      sound/pci/emu10k1/built-in.o
+  LD      sound/pci/hda/built-in.o
+  LD      sound/pci/ice1712/built-in.o
+  LD      sound/pci/korg1212/built-in.o
+  LD      sound/pci/lola/built-in.o
+  LD      sound/pci/lx6464es/built-in.o
+  LD      sound/pci/mixart/built-in.o
+  LD      sound/pci/nm256/built-in.o
+  LD      sound/pci/oxygen/built-in.o
+  CC      drivers/hid/hid-ntrig.o
+  LD      sound/pci/pcxhr/built-in.o
+  LD      sound/pci/riptide/built-in.o
+  LD      sound/pci/rme9652/built-in.o
+  LD      sound/pci/trident/built-in.o
+  LD      sound/pci/vx222/built-in.o
+  LD      sound/pci/ymfpci/built-in.o
+  LD      sound/pci/built-in.o
+drivers/hid/hid-ntrig.c:1026:2: warning: initialization from incompatible pointer type [enabled by default]
+  .input_configured = ntrig_input_configured,
+  ^
+drivers/hid/hid-ntrig.c:1026:2: warning: (near initialization for 'ntrig_driver.input_configured') [enabled by default]
+  LD      sound/pcmcia/pdaudiocf/built-in.o
+  LD      sound/pcmcia/vx/built-in.o
+  LD      sound/pcmcia/built-in.o
+  LD      sound/ppc/built-in.o
+  LD      sound/sh/built-in.o
+  CC      kernel/kallsyms.o
+  LD      sound/soc/built-in.o
+  CC      fs/ext4/xattr_user.o
+  LD      sound/sparc/built-in.o
+  LD      sound/spi/built-in.o
+  LD      sound/synth/built-in.o
+  CC      sound/usb/card.o
+  CC      drivers/hid/hid-pl.o
+  CC      kernel/cgroup.o
+  CC      fs/ext4/xattr_trusted.o
+  CC      drivers/hid/hid-petalynx.o
+  CC      drivers/hid/hid-samsung.o
+  CC      fs/ext4/inline.o
+  CC      sound/usb/clock.o
+  CC      drivers/hid/hid-sjoy.o
+  CC      drivers/hid/hid-sony.o
+  CC      sound/usb/endpoint.o
+  CC      drivers/hid/hid-sunplus.o
+  CC      drivers/hid/hid-gaff.o
+  CC      sound/usb/format.o
+  CC      fs/ext4/xattr_security.o
+  CC      drivers/hid/hid-tmff.o
+  LD      fs/ext4/ext4.o
+  CC      kernel/res_counter.o
+  LD      fs/ext4/built-in.o
+  CC      fs/fat/cache.o
+  CC      drivers/hid/hid-topseed.o
+  CC      sound/usb/helper.o
+  CC      kernel/stop_machine.o
+  CC      drivers/hid/hid-twinhan.o
+  CC      sound/usb/mixer.o
+  CC      fs/fat/dir.o
+  CC      drivers/hid/hid-zpff.o
+  CC      kernel/audit.o
+  CC      drivers/hid/usbhid/hid-core.o
+  CC      fs/fat/fatent.o
+  CC      drivers/hid/usbhid/hid-quirks.o
+  CC      sound/usb/mixer_quirks.o
+  CC      kernel/auditfilter.o
+  CC      fs/fat/file.o
+  LD      drivers/hid/usbhid/usbhid.o
+  LD      drivers/hid/usbhid/built-in.o
+  LD      drivers/hid/hid.o
+  LD      drivers/hid/built-in.o
+  LD      drivers/hsi/clients/built-in.o
+  LD      drivers/hsi/built-in.o
+  CC      drivers/i2c/i2c-boardinfo.o
+  CC      sound/usb/pcm.o
+  CC      fs/fat/inode.o
+  CC      drivers/i2c/i2c-core.o
+  CC      sound/usb/proc.o
+  CC      kernel/auditsc.o
+  CC      sound/usb/quirks.o
+  CC      fs/fat/misc.o
+  LD      drivers/i2c/algos/built-in.o
+  LD      drivers/i2c/busses/built-in.o
+  LD      drivers/i2c/muxes/built-in.o
+  LD      drivers/i2c/built-in.o
+  LD      drivers/idle/built-in.o
+  CC      drivers/input/input.o
+  CC      fs/fat/nfs.o
+  CC      sound/usb/stream.o
+  CC      fs/fat/namei_msdos.o
+  CC      kernel/audit_watch.o
+  CC      sound/usb/midi.o
+  CC      fs/fat/namei_vfat.o
+  CC      kernel/audit_tree.o
+  CC      drivers/input/input-compat.o
+  CC      drivers/input/input-mt.o
+  CC      drivers/input/ff-core.o
+  LD      fs/fat/fat.o
+  LD      fs/fat/vfat.o
+  LD      fs/fat/msdos.o
+  LD      fs/fat/built-in.o
+  CC      fs/fuse/dev.o
+  CC      kernel/seccomp.o
+  LD      sound/usb/6fire/built-in.o
+  LD      sound/usb/caiaq/built-in.o
+  LD      sound/usb/misc/built-in.o
+  LD      sound/usb/usx2y/built-in.o
+  LD      sound/usb/snd-usb-audio.o
+  LD      sound/usb/snd-usbmidi-lib.o
+  LD      sound/usb/built-in.o
+  CC      sound/last.o
+  CC      drivers/input/mousedev.o
+In file included from fs/fuse/dev.c:10:0:
+fs/fuse/dev.c: In function 'fuse_request_send_ex':
+fs/fuse/fuse.h:63:29: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+ #define FUSE_IOLOG_INIT()   struct timespec _tstart, _tend
+                             ^
+fs/fuse/dev.c:528:2: note: in expansion of macro 'FUSE_IOLOG_INIT'
+  FUSE_IOLOG_INIT();
+  ^
+  LD      sound/soundcore.o
+  LD      sound/built-in.o
+  LD      firmware/built-in.o
+  CC      net/socket.o
+  CC      kernel/rcutree.o
+  CC      drivers/input/evdev.o
+  CC      fs/fuse/dir.o
+  LD      drivers/input/keyboard/built-in.o
+  CC      drivers/input/misc/uinput.o
+  CC      net/802/p8022.o
+  CC      kernel/utsname_sysctl.o
+  CC      kernel/tracepoint.o
+  CC      net/802/psnap.o
+  LD      drivers/input/misc/built-in.o
+  LD      drivers/input/mouse/built-in.o
+  CC      fs/fuse/file.o
+  CC      drivers/input/touchscreen/mediatek/mtk_tpd.o
+  CC      kernel/elfcore.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from drivers/input/touchscreen/mediatek/tpd.h:14,
+                 from drivers/input/touchscreen/mediatek/mtk_tpd.c:21:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+  CC      kernel/irq_work.o
+  CC      net/802/stp.o
+  CC      drivers/input/touchscreen/mediatek/tpd_button.o
+  CC      kernel/cpu_pm.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from drivers/input/touchscreen/mediatek/tpd.h:14,
+                 from drivers/input/touchscreen/mediatek/tpd_button.c:1:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+  BC      kernel/timeconst.h
+  CC      kernel/time.o
+  CC      drivers/input/touchscreen/mediatek/tpd_calibrate.o
+  LD      net/802/built-in.o
+  CC      net/8021q/vlan_core.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from drivers/input/touchscreen/mediatek/tpd.h:14,
+                 from drivers/input/touchscreen/mediatek/tpd_calibrate.c:1:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+  CC      fs/fuse/inode.o
+  CC      drivers/input/touchscreen/mediatek/tpd_debug.o
+  LD      kernel/built-in.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from drivers/input/touchscreen/mediatek/tpd.h:14,
+                 from drivers/input/touchscreen/mediatek/tpd_debug.c:7:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+  CC      net/8021q/vlan.o
+  LD      arch/arm/lib/built-in.o
+  AS      arch/arm/lib/ashldi3.o
+  AS      arch/arm/lib/ashrdi3.o
+  AS      arch/arm/lib/backtrace.o
+  AS      arch/arm/lib/call_with_stack.o
+  AS      arch/arm/lib/changebit.o
+  AS      arch/arm/lib/clear_user.o
+  CC      drivers/input/touchscreen/mediatek/tpd_default.o
+  AS      arch/arm/lib/clearbit.o
+  AS      arch/arm/lib/copy_from_user.o
+  AS      arch/arm/lib/copy_page.o
+  AS      arch/arm/lib/copy_to_user.o
+  AS      arch/arm/lib/csumipv6.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from drivers/input/touchscreen/mediatek/tpd.h:14,
+                 from drivers/input/touchscreen/mediatek/tpd_default.c:1:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+  AS      arch/arm/lib/csumpartial.o
+  AS      arch/arm/lib/csumpartialcopy.o
+  AS      arch/arm/lib/csumpartialcopyuser.o
+  AS      arch/arm/lib/delay-loop.o
+  CC      fs/fuse/control.o
+  CC      drivers/input/touchscreen/mediatek/tpd_init.o
+  CC      arch/arm/lib/delay.o
+  CC      drivers/input/touchscreen/mediatek/tpd_misc.o
+  AS      arch/arm/lib/div64.o
+  AS      arch/arm/lib/findbit.o
+  AS      arch/arm/lib/getuser.o
+  AS      arch/arm/lib/io-readsb.o
+  CC      net/8021q/vlan_dev.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from drivers/input/touchscreen/mediatek/tpd.h:14,
+                 from drivers/input/touchscreen/mediatek/tpd_misc.c:1:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+  AS      arch/arm/lib/io-readsl.o
+  AS      arch/arm/lib/io-readsw-armv4.o
+  AS      arch/arm/lib/io-writesb.o
+  CC      drivers/input/touchscreen/mediatek/tpd_setting.o
+  AS      arch/arm/lib/io-writesl.o
+  AS      arch/arm/lib/io-writesw-armv4.o
+  AS      arch/arm/lib/lib1funcs.o
+  LD      fs/fuse/fuse.o
+  LD      fs/fuse/built-in.o
+  CC      fs/isofs/namei.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from drivers/input/touchscreen/mediatek/tpd.h:14,
+                 from drivers/input/touchscreen/mediatek/tpd_setting.c:1:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+  AS      arch/arm/lib/lshrdi3.o
+  AS      arch/arm/lib/memchr.o
+  AS      arch/arm/lib/memcpy.o
+  AS      arch/arm/lib/memmove.o
+  AS      arch/arm/lib/memset.o
+  AS      arch/arm/lib/memzero.o
+  CC      drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.o
+  AS      arch/arm/lib/muldi3.o
+  AS      arch/arm/lib/putuser.o
+  AS      arch/arm/lib/setbit.o
+  AS      arch/arm/lib/strchr.o
+  CC      net/8021q/vlan_netlink.o
+  AS      arch/arm/lib/strrchr.o
+  AS      arch/arm/lib/testchangebit.o
+  AS      arch/arm/lib/testclearbit.o
+  AS      arch/arm/lib/testsetbit.o
+  CC      fs/isofs/inode.o
+  AS      arch/arm/lib/ucmpdi2.o
+In file included from include/mach/mt_gpio.h:15:0,
+                 from /home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/drivers/input/touchscreen/mediatek/tpd.h:14,
+                 from drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:13:
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:128:0: warning: "GPIO_LCM_STB_M_PWM" redefined [enabled by default]
+ #define GPIO_LCM_STB_M_PWM   GPIO_MODE_06
+ ^
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/mach-mt8127/hq8127_tb_b2b_l/dct/dct/inc/cust_gpio_usage.h:127:0: note: this is the location of the previous definition
+ #define GPIO_LCM_STB_M_PWM  GPIO_MODE_03
+ ^
+  AR      arch/arm/lib/lib.a
+cp /home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/drivers/input/touchscreen/gsl_point_id drivers/input/touchscreen/gsl_point_id.o
+  CC      net/bridge/br.o
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gsl_write_interface':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:181:9: warning: missing braces around initializer [-Wmissing-braces]
+  struct i2c_msg xfer_msg[1] = {0};
+         ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:181:9: warning: (near initialization for 'xfer_msg[0]') [-Wmissing-braces]
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gsl_rawdata_proc_read':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:291:3: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+   static short* gsl_dac;
+   ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:302:3: warning: passing argument 1 of 'gsl_obtain_array_data_ogv' from incompatible pointer type [enabled by default]
+   gsl_obtain_array_data_ogv(gsl_ogv,24,14);
+   ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:118:12: note: expected 'int *' but argument is of type 'short int *'
+ extern int gsl_obtain_array_data_ogv(int*ogv,int i_max,int j_max);
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:319:3: warning: passing argument 1 of 'gsl_obtain_array_data_dac' from incompatible pointer type [enabled by default]
+   gsl_obtain_array_data_dac(gsl_dac,4,14);
+   ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:119:12: note: expected 'unsigned int *' but argument is of type 'short int *'
+ extern int gsl_obtain_array_data_dac(unsigned int *dac,int i_max,int j_max);
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gsl_read_MorePage':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:690:1: warning: no return statement in function returning non-void [-Wreturn-type]
+ }
+ ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gsl_quit_doze':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1108:6: warning: unused variable 'tmp' [-Wunused-variable]
+  u32 tmp;
+      ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gsl_sysfs_version_show':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1173:10: warning: unused variable 'len' [-Wunused-variable]
+  ssize_t len=0;
+          ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gt91xxge_config_read_proc':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1279:12: warning: unused variable 'len' [-Wunused-variable]
+        int len = 0;
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gt91xxg_enable_config_read_proc':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1327:12: warning: unused variable 'len' [-Wunused-variable]
+        int len = 0;
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gt91xxgc_config_read_proc':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1378:12: warning: unused variable 'len' [-Wunused-variable]
+        int len = 0;
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gt91xxgv_config_read_proc':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1426:12: warning: unused variable 'len' [-Wunused-variable]
+        int len = 0;
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gt91xxgm_config_read_proc':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1474:12: warning: unused variable 'len' [-Wunused-variable]
+        int len = 0;
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gt91xxgo_config_read_proc':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1522:12: warning: unused variable 'len' [-Wunused-variable]
+        int len = 0;
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gt91xxgw_config_read_proc':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1570:12: warning: unused variable 'len' [-Wunused-variable]
+        int len = 0;
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gt91xxgs_config_read_proc':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1618:12: warning: unused variable 'len' [-Wunused-variable]
+        int len = 0;
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gt91xxgz_config_read_proc':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1666:12: warning: unused variable 'len' [-Wunused-variable]
+        int len = 0;
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gt91xxgup_config_read_proc':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1714:12: warning: unused variable 'len' [-Wunused-variable]
+        int len = 0;
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gt91xxgdo_config_read_proc':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1762:12: warning: unused variable 'len' [-Wunused-variable]
+        int len = 0;
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gt91xxgle_config_read_proc':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1810:12: warning: unused variable 'len' [-Wunused-variable]
+        int len = 0;
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gt91xxgri_config_read_proc':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1858:12: warning: unused variable 'len' [-Wunused-variable]
+        int len = 0;
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gt91xxgdoub_config_read_proc':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1906:12: warning: unused variable 'len' [-Wunused-variable]
+        int len = 0;
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gsl_report_work':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1960:9: warning: missing braces around initializer [-Wmissing-braces]
+  struct gsl_touch_info cinfo={0};
+         ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1960:9: warning: (near initialization for 'cinfo.x') [-Wmissing-braces]
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2016:2: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+  int tmp1 = 0;
+  ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2046:4: warning: suggest parentheses around assignment used as truth value [-Wparentheses]
+    if(tpd->gesture_enablec = 1)
+    ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2050:4: warning: suggest parentheses around assignment used as truth value [-Wparentheses]
+    if(tpd->gesture_enablee = 1)
+    ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2054:4: warning: suggest parentheses around assignment used as truth value [-Wparentheses]
+    if(tpd->gesture_enablew = 1)
+    ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2058:4: warning: suggest parentheses around assignment used as truth value [-Wparentheses]
+    if(tpd->gesture_enableo = 1)
+    ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2062:4: warning: suggest parentheses around assignment used as truth value [-Wparentheses]
+    if(tpd->gesture_enablem = 1)
+    ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2066:3: warning: suggest parentheses around assignment used as truth value [-Wparentheses]
+   if(tpd->gesture_enablez = 1)
+   ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2070:4: warning: suggest parentheses around assignment used as truth value [-Wparentheses]
+    if(tpd->gesture_enablev = 1)
+    ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2074:4: warning: suggest parentheses around assignment used as truth value [-Wparentheses]
+    if(tpd->gesture_enables = 1)
+    ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2078:4: warning: suggest parentheses around assignment used as truth value [-Wparentheses]
+    if(tpd->gesture_enabledoub = 1)
+    ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1958:6: warning: unused variable 'ret' [-Wunused-variable]
+  u16 ret = 0;
+      ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1957:5: warning: unused variable 'i' [-Wunused-variable]
+  u8 i = 0;
+     ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'tpd_eint_interrupt_handler':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2270:1: warning: no return statement in function returning non-void [-Wreturn-type]
+ }
+ ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: At top level:
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2300:2: warning: initialization from incompatible pointer type [enabled by default]
+  .write = gsl_config_write_proc,
+  ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2300:2: warning: (near initialization for 'gsl_seq_fops.write') [enabled by default]
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gsl_probe':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2367:1: warning: passing argument 3 of 'mt_eint_registration' from incompatible pointer type [enabled by default]
+ mt_eint_registration(CUST_EINT_TOUCH_PANEL_NUM, EINTF_TRIGGER_RISING, tpd_eint_interrupt_handler, 1);
+ ^
+In file included from /home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/drivers/input/touchscreen/mediatek/tpd.h:22:0,
+                 from drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:13:
+arch/arm/mach-mt8127/include/mach/eint.h:84:13: note: expected 'void (*)(void)' but argument is of type 'int (*)(void)'
+ extern void mt_eint_registration(unsigned int eint_num, unsigned int flow, void (EINT_FUNC_PTR)(void), unsigned int is_auto_umask);
+             ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2308:16: warning: unused variable 'tp_data' [-Wunused-variable]
+  unsigned char tp_data[4];
+                ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2307:6: warning: unused variable 'i' [-Wunused-variable]
+  int i,err;
+      ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: At top level:
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2582:2: warning: initialization from incompatible pointer type [enabled by default]
+  .detect = gsl_detect,
+  ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2582:2: warning: (near initialization for 'gsl_i2c_driver.detect') [enabled by default]
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2719:2: warning: initialization from incompatible pointer type [enabled by default]
+  .suspend = gsl_suspend,
+  ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2719:2: warning: (near initialization for 'gsl_driver.suspend') [enabled by default]
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2720:2: warning: initialization from incompatible pointer type [enabled by default]
+  .resume = gsl_resume,
+  ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2720:2: warning: (near initialization for 'gsl_driver.resume') [enabled by default]
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gsl_driver_init':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:2735:2: warning: suggest parentheses around assignment used as truth value [-Wparentheses]
+  if(ret = tpd_driver_add(&gsl_driver) < 0)
+  ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: At top level:
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:121:12: warning: 'open_short_row' defined but not used [-Wunused-variable]
+ static int open_short_row;
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:122:12: warning: 'open_short_col' defined but not used [-Wunused-variable]
+ static int open_short_col;
+            ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1416:31: warning: 'gt91xxgc_config_proc' defined but not used [-Wunused-variable]
+ static struct proc_dir_entry *gt91xxgc_config_proc = NULL;
+                               ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1464:31: warning: 'gt91xxgv_config_proc' defined but not used [-Wunused-variable]
+ static struct proc_dir_entry *gt91xxgv_config_proc = NULL;
+                               ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1512:31: warning: 'gt91xxgm_config_proc' defined but not used [-Wunused-variable]
+ static struct proc_dir_entry *gt91xxgm_config_proc = NULL;
+                               ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1560:31: warning: 'gt91xxgo_config_proc' defined but not used [-Wunused-variable]
+ static struct proc_dir_entry *gt91xxgo_config_proc = NULL;
+                               ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1608:31: warning: 'gt91xxgw_config_proc' defined but not used [-Wunused-variable]
+ static struct proc_dir_entry *gt91xxgw_config_proc = NULL;
+                               ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1656:31: warning: 'gt91xxgs_config_proc' defined but not used [-Wunused-variable]
+ static struct proc_dir_entry *gt91xxgs_config_proc = NULL;
+                               ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1704:31: warning: 'gt91xxgz_config_proc' defined but not used [-Wunused-variable]
+ static struct proc_dir_entry *gt91xxgz_config_proc = NULL;
+                               ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1752:31: warning: 'gt91xxgup_config_proc' defined but not used [-Wunused-variable]
+ static struct proc_dir_entry *gt91xxgup_config_proc = NULL;
+                               ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1800:31: warning: 'gt91xxgdo_config_proc' defined but not used [-Wunused-variable]
+ static struct proc_dir_entry *gt91xxgdo_config_proc = NULL;
+                               ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1848:31: warning: 'gt91xxgle_config_proc' defined but not used [-Wunused-variable]
+ static struct proc_dir_entry *gt91xxgle_config_proc = NULL;
+                               ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1896:31: warning: 'gt91xxgri_config_proc' defined but not used [-Wunused-variable]
+ static struct proc_dir_entry *gt91xxgri_config_proc = NULL;
+                               ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1944:31: warning: 'gt91xxgdoub_config_proc' defined but not used [-Wunused-variable]
+ static struct proc_dir_entry *gt91xxgdoub_config_proc = NULL;
+                               ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gsl_sysfs_init':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:1228:1: warning: control reaches end of non-void function [-Wreturn-type]
+ }
+ ^
+  CC      net/8021q/vlanproc.o
+  CC      net/bridge/br_device.o
+  CC      fs/isofs/dir.o
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c: In function 'gsl_probe':
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:422:5: warning: 'rstate' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  u8 rstate,tstate;
+     ^
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ts_driver.c:422:12: warning: 'tstate' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  u8 rstate,tstate;
+            ^
+  CC      drivers/input/touchscreen/mediatek/GSL3670/gsl_ReadArrayData.o
+  LD      net/8021q/8021q.o
+  LD      net/8021q/built-in.o
+  LD      drivers/irqchip/built-in.o
+  CC      drivers/leds/led-core.o
+  CC      net/bridge/br_fdb.o
+drivers/input/touchscreen/mediatek/GSL3670/gsl_ReadArrayData.c:71:12: warning: 'gsl_ogv_new' defined but not used [-Wunused-variable]
+ static int gsl_ogv_new[24*14];
+            ^
+  CC      fs/isofs/util.o
+  CC      drivers/leds/led-class.o
+  CC      fs/isofs/rock.o
+  CC      drivers/leds/led-triggers.o
+  LD      drivers/input/touchscreen/mediatek/GSL3670/built-in.o
+  LD      drivers/input/touchscreen/mediatek/built-in.o
+  LD      drivers/input/touchscreen/built-in.o
+  LD      drivers/input/input-core.o
+  LD      drivers/input/built-in.o
+  LD      drivers/lguest/built-in.o
+  LD      drivers/macintosh/built-in.o
+  CC      drivers/leds/trigger/ledtrig-timer.o
+  CC      drivers/md/dm-uevent.o
+  CC      fs/isofs/export.o
+  CC      net/bridge/br_forward.o
+  LD      drivers/leds/trigger/built-in.o
+  LD      drivers/leds/built-in.o
+  LD      drivers/media/common/b2c2/built-in.o
+  LD      drivers/media/common/saa7146/built-in.o
+  LD      drivers/media/common/siano/built-in.o
+  LD      drivers/media/common/built-in.o
+  LD      drivers/media/firewire/built-in.o
+  LD      drivers/media/i2c/soc_camera/built-in.o
+  LD      drivers/media/i2c/built-in.o
+  LD      drivers/media/mmc/siano/built-in.o
+  LD      drivers/media/mmc/built-in.o
+  LD      drivers/media/parport/built-in.o
+  LD      drivers/media/pci/b2c2/built-in.o
+  LD      drivers/media/pci/ddbridge/built-in.o
+  LD      drivers/media/pci/dm1105/built-in.o
+  CC      fs/isofs/joliet.o
+  LD      drivers/media/pci/mantis/built-in.o
+  LD      drivers/media/pci/ngene/built-in.o
+  LD      drivers/media/pci/pluto2/built-in.o
+  CC      drivers/md/dm.o
+  LD      drivers/media/pci/pt1/built-in.o
+  LD      drivers/media/pci/saa7146/built-in.o
+  LD      drivers/media/pci/ttpci/built-in.o
+  LD      drivers/media/pci/built-in.o
+  LD      drivers/media/platform/davinci/built-in.o
+  LD      drivers/media/platform/built-in.o
+  CC      drivers/media/rc/keymaps/rc-adstech-dvb-t-pci.o
+  CC      net/bridge/br_if.o
+  CC      fs/isofs/compress.o
+  CC      drivers/media/rc/keymaps/rc-alink-dtu-m.o
+  CC      drivers/media/rc/keymaps/rc-anysee.o
+  CC      drivers/media/rc/keymaps/rc-apac-viewcomp.o
+  LD      fs/isofs/isofs.o
+  LD      fs/isofs/built-in.o
+  CC      fs/jbd/transaction.o
+  CC      drivers/media/rc/keymaps/rc-asus-pc39.o
+  CC      drivers/media/rc/keymaps/rc-asus-ps3-100.o
+  CC      net/bridge/br_input.o
+  CC      drivers/media/rc/keymaps/rc-ati-tv-wonder-hd-600.o
+  CC      drivers/md/dm-table.o
+  CC      drivers/media/rc/keymaps/rc-ati-x10.o
+  CC      fs/jbd/commit.o
+  CC      drivers/media/rc/keymaps/rc-avermedia-a16d.o
+  CC      net/bridge/br_ioctl.o
+  CC      drivers/media/rc/keymaps/rc-avermedia.o
+  CC      drivers/media/rc/keymaps/rc-avermedia-cardbus.o
+  CC      drivers/md/dm-target.o
+  CC      fs/jbd/recovery.o
+  CC      net/bridge/br_notify.o
+  CC      drivers/media/rc/keymaps/rc-avermedia-dvbt.o
+  CC      drivers/md/dm-linear.o
+  CC      drivers/media/rc/keymaps/rc-avermedia-m135a.o
+  CC      fs/jbd/checkpoint.o
+  CC      drivers/media/rc/keymaps/rc-avermedia-m733a-rm-k6.o
+  CC      net/bridge/br_stp.o
+  CC      drivers/md/dm-stripe.o
+  CC      drivers/media/rc/keymaps/rc-avermedia-rm-ks.o
+  CC      fs/jbd/revoke.o
+  CC      drivers/media/rc/keymaps/rc-avertv-303.o
+  CC      net/bridge/br_stp_bpdu.o
+  CC      drivers/md/dm-ioctl.o
+  CC      drivers/media/rc/keymaps/rc-azurewave-ad-tu700.o
+  CC      drivers/media/rc/keymaps/rc-behold.o
+  CC      fs/jbd/journal.o
+  CC      drivers/media/rc/keymaps/rc-behold-columbus.o
+  CC      net/bridge/br_stp_if.o
+  CC      drivers/media/rc/keymaps/rc-budget-ci-old.o
+  CC      drivers/media/rc/keymaps/rc-cinergy-1400.o
+  CC      drivers/md/dm-io.o
+  CC      drivers/media/rc/keymaps/rc-cinergy.o
+  CC      drivers/media/rc/keymaps/rc-dib0700-nec.o
+  CC      net/bridge/br_stp_timer.o
+  CC      drivers/media/rc/keymaps/rc-dib0700-rc5.o
+  CC      drivers/md/dm-kcopyd.o
+  LD      fs/jbd/jbd.o
+  LD      fs/jbd/built-in.o
+  CC      fs/jbd2/transaction.o
+  CC      drivers/media/rc/keymaps/rc-digitalnow-tinytwin.o
+  CC      drivers/media/rc/keymaps/rc-digittrade.o
+  CC      net/bridge/br_netlink.o
+  CC      drivers/media/rc/keymaps/rc-dm1105-nec.o
+  CC      drivers/md/dm-sysfs.o
+  CC      drivers/media/rc/keymaps/rc-dntv-live-dvb-t.o
+  CC      drivers/media/rc/keymaps/rc-dntv-live-dvbt-pro.o
+  CC      drivers/md/dm-builtin.o
+  CC      net/bridge/br_sysfs_if.o
+  CC      drivers/media/rc/keymaps/rc-em-terratec.o
+  CC      fs/jbd2/commit.o
+  CC      drivers/md/dm-crypt.o
+  CC      drivers/media/rc/keymaps/rc-encore-enltv2.o
+  CC      drivers/media/rc/keymaps/rc-encore-enltv.o
+  CC      net/bridge/br_sysfs_br.o
+  CC      drivers/media/rc/keymaps/rc-encore-enltv-fm53.o
+  CC      drivers/media/rc/keymaps/rc-evga-indtube.o
+  CC      drivers/media/rc/keymaps/rc-eztv.o
+  CC      fs/jbd2/recovery.o
+  LD      drivers/md/dm-mod.o
+  LD      drivers/md/built-in.o
+  CC      drivers/media/rc/keymaps/rc-flydvb.o
+  LD      drivers/mfd/built-in.o
+  CC      lib/bcd.o
+  CC      lib/div64.o
+  CC      net/bridge/br_netfilter.o
+  CC      drivers/media/rc/keymaps/rc-flyvideo.o
+  CC      lib/sort.o
+  CC      lib/parser.o
+  CC      drivers/media/rc/keymaps/rc-fusionhdtv-mce.o
+  CC      fs/jbd2/checkpoint.o
+  CC      drivers/media/rc/keymaps/rc-gadmei-rm008z.o
+  CC      lib/halfmd4.o
+  CC      drivers/media/rc/keymaps/rc-genius-tvgo-a11mce.o
+  CC      lib/debug_locks.o
+  CC      drivers/media/rc/keymaps/rc-gotview7135.o
+  CC      lib/random32.o
+  CC      fs/jbd2/revoke.o
+  CC      lib/bust_spinlocks.o
+  CC      drivers/media/rc/keymaps/rc-imon-mce.o
+  CC      net/bridge/br_multicast.o
+  CC      drivers/media/rc/keymaps/rc-imon-pad.o
+  CC      lib/hexdump.o
+  CC      lib/kasprintf.o
+  CC      drivers/media/rc/keymaps/rc-iodata-bctv7e.o
+  CC      lib/bitmap.o
+  CC      fs/jbd2/journal.o
+  CC      drivers/media/rc/keymaps/rc-it913x-v1.o
+  CC      drivers/media/rc/keymaps/rc-it913x-v2.o
+  CC      lib/scatterlist.o
+  CC      drivers/media/rc/keymaps/rc-kaiomy.o
+  CC      lib/gcd.o
+  CC      lib/lcm.o
+  CC      lib/list_sort.o
+  CC      net/bridge/br_mdb.o
+  CC      drivers/media/rc/keymaps/rc-kworld-315u.o
+  CC      lib/uuid.o
+  CC      lib/flex_array.o
+  CC      drivers/media/rc/keymaps/rc-kworld-pc150u.o
+  CC      drivers/media/rc/keymaps/rc-kworld-plus-tv-analog.o
+  CC      lib/iovec.o
+  CC      lib/bsearch.o
+  LD      net/bridge/bridge.o
+  CC      lib/find_last_bit.o
+  CC      drivers/media/rc/keymaps/rc-leadtek-y04g0051.o
+  LD      net/bridge/built-in.o
+  CC      net/core/sock.o
+  CC      lib/find_next_bit.o
+  CC      lib/llist.o
+  CC      drivers/media/rc/keymaps/rc-lirc.o
+  CC      lib/memweight.o
+  LD      fs/jbd2/jbd2.o
+  LD      fs/jbd2/built-in.o
+  CC      drivers/media/rc/keymaps/rc-lme2510.o
+  CC      fs/nls/nls_base.o
+  CC      lib/kfifo.o
+  CC      drivers/media/rc/keymaps/rc-manli.o
+  CC      fs/nls/nls_cp437.o
+  CC      lib/string_helpers.o
+  CC      drivers/media/rc/keymaps/rc-medion-x10.o
+  CC      lib/kstrtox.o
+  CC      fs/nls/nls_cp950.o
+  CC      drivers/media/rc/keymaps/rc-medion-x10-digitainer.o
+  CC      lib/pci_iomap.o
+  CC      drivers/media/rc/keymaps/rc-medion-x10-or2x.o
+  CC      fs/nls/nls_ascii.o
+  CC      lib/iomap_copy.o
+  CC      drivers/media/rc/keymaps/rc-msi-digivox-ii.o
+  CC      fs/nls/nls_iso8859-1.o
+  CC      lib/devres.o
+  CC      drivers/media/rc/keymaps/rc-msi-digivox-iii.o
+  CC      fs/nls/nls_utf8.o
+  CC      lib/hweight.o
+  CC      lib/smp_processor_id.o
+  LD      fs/nls/built-in.o
+  CC      fs/notify/fsnotify.o
+  CC      drivers/media/rc/keymaps/rc-msi-tvanywhere.o
+  CC      net/core/request_sock.o
+  CC      lib/bitrev.o
+  CC      drivers/media/rc/keymaps/rc-msi-tvanywhere-plus.o
+  CC      lib/crc-ccitt.o
+  CC      drivers/media/rc/keymaps/rc-nebula.o
+  CC      fs/notify/notification.o
+  CC      lib/crc16.o
+  CC      drivers/media/rc/keymaps/rc-nec-terratec-cinergy-xs.o
+  HOSTCC  lib/gen_crc32table
+  CC      net/core/skbuff.o
+  CC      lib/libcrc32c.o
+  CC      drivers/media/rc/keymaps/rc-norwood.o
+  CC      lib/genalloc.o
+  CC      fs/notify/group.o
+  CC      drivers/media/rc/keymaps/rc-npgtech.o
+  CC      drivers/media/rc/keymaps/rc-pctv-sedna.o
+  CC      fs/notify/inode_mark.o
+  CC      lib/lzo/lzo1x_compress.o
+  CC      drivers/media/rc/keymaps/rc-pinnacle-color.o
+lib/lzo/lzo1x_compress.c:215:1: warning: return type defaults to 'int' [-Wreturn-type]
+ lzo1x_1_do_compress_zram(const unsigned char *in, size_t in_len,
+ ^
+lib/lzo/lzo1x_compress.c: In function 'lzo1x_1_compress_zram':
+lib/lzo/lzo1x_compress.c:513:34: warning: initialization from incompatible pointer type [enabled by default]
+   {       unsigned int *tmp_op = op;
+                                  ^
+lib/lzo/lzo1x_compress.c:569:27: warning: initialization from incompatible pointer type [enabled by default]
+   unsigned int *tmp_out = out;
+                           ^
+  CC      drivers/media/rc/keymaps/rc-pinnacle-grey.o
+  CC      fs/notify/mark.o
+  CC      lib/lzo/lzo1x_decompress_safe.o
+  CC      drivers/media/rc/keymaps/rc-pinnacle-pctv-hd.o
+  CC      drivers/media/rc/keymaps/rc-pixelview.o
+  LD      lib/lzo/lzo_compress.o
+  LD      lib/lzo/lzo_decompress.o
+  LD      lib/lzo/built-in.o
+  CC      fs/notify/vfsmount_mark.o
+  CC      lib/zlib_deflate/deflate.o
+  CC      drivers/media/rc/keymaps/rc-pixelview-mk12.o
+  CC      fs/notify/fdinfo.o
+  CC      drivers/media/rc/keymaps/rc-pixelview-002t.o
+  CC      drivers/media/rc/keymaps/rc-pixelview-new.o
+  CC      lib/zlib_deflate/deftree.o
+  CC      fs/notify/dnotify/dnotify.o
+  CC      drivers/media/rc/keymaps/rc-powercolor-real-angel.o
+  CC      net/core/iovec.o
+  LD      fs/notify/dnotify/built-in.o
+  CC      drivers/media/rc/keymaps/rc-proteus-2309.o
+  LD      fs/notify/fanotify/built-in.o
+  CC      fs/notify/inotify/inotify_fsnotify.o
+  CC      drivers/media/rc/keymaps/rc-purpletv.o
+  CC      net/core/datagram.o
+  CC      fs/notify/inotify/inotify_user.o
+  CC      drivers/media/rc/keymaps/rc-pv951.o
+  CC      lib/zlib_deflate/deflate_syms.o
+  CC      drivers/media/rc/keymaps/rc-hauppauge.o
+  LD      lib/zlib_deflate/zlib_deflate.o
+  LD      lib/zlib_deflate/built-in.o
+  CC      lib/zlib_inflate/inffast.o
+  CC      drivers/media/rc/keymaps/rc-rc6-mce.o
+  LD      fs/notify/inotify/built-in.o
+  LD      fs/notify/built-in.o
+  CC      fs/proc/task_mmu.o
+  CC      lib/zlib_inflate/inflate.o
+  CC      drivers/media/rc/keymaps/rc-real-audio-220-32-keys.o
+  CC      net/core/stream.o
+  CC      drivers/media/rc/keymaps/rc-reddo.o
+  CC      net/core/scm.o
+  CC      drivers/media/rc/keymaps/rc-snapstream-firefly.o
+  CC      drivers/media/rc/keymaps/rc-streamzap.o
+  CC      fs/proc/inode.o
+  CC      lib/zlib_inflate/infutil.o
+  CC      drivers/media/rc/keymaps/rc-tbs-nec.o
+  CC      lib/zlib_inflate/inftrees.o
+  CC      net/core/gen_stats.o
+  CC      lib/zlib_inflate/inflate_syms.o
+  CC      drivers/media/rc/keymaps/rc-technisat-usb2.o
+  CC      fs/proc/root.o
+  LD      lib/zlib_inflate/zlib_inflate.o
+  LD      lib/zlib_inflate/built-in.o
+  CC      lib/textsearch.o
+  CC      drivers/media/rc/keymaps/rc-terratec-cinergy-xs.o
+  CC      drivers/media/rc/keymaps/rc-terratec-slim.o
+  CC      lib/ts_kmp.o
+  CC      fs/proc/base.o
+  CC      net/core/gen_estimator.o
+  CC      drivers/media/rc/keymaps/rc-terratec-slim-2.o
+  CC      lib/ts_bm.o
+  CC      drivers/media/rc/keymaps/rc-tevii-nec.o
+  CC      lib/ts_fsm.o
+  CC      drivers/media/rc/keymaps/rc-tivo.o
+  CC      net/core/net_namespace.o
+  CC      drivers/media/rc/keymaps/rc-total-media-in-hand.o
+  CC      lib/percpu_counter.o
+  CC      drivers/media/rc/keymaps/rc-total-media-in-hand-02.o
+  CC      drivers/media/rc/keymaps/rc-trekstor.o
+  CC      lib/audit.o
+  CC      net/core/secure_seq.o
+  CC      fs/proc/generic.o
+  CC      drivers/media/rc/keymaps/rc-tt-1500.o
+  CC      lib/syscall.o
+  CC      net/core/flow_dissector.o
+  CC      drivers/media/rc/keymaps/rc-twinhan1027.o
+  CC      lib/nlattr.o
+  CC      fs/proc/array.o
+  CC      drivers/media/rc/keymaps/rc-videomate-m1f.o
+  CC      drivers/media/rc/keymaps/rc-videomate-s350.o
+  CC      net/core/sysctl_net_core.o
+  CC      lib/cpu_rmap.o
+  CC      drivers/media/rc/keymaps/rc-videomate-tv-pvr.o
+  CC      fs/proc/fd.o
+  CC      drivers/media/rc/keymaps/rc-winfast.o
+  CC      lib/dynamic_queue_limits.o
+  CC      net/core/dev.o
+  CC      drivers/media/rc/keymaps/rc-winfast-usbii-deluxe.o
+  CC      lib/strncpy_from_user.o
+  CC      fs/proc/proc_tty.o
+  CC      lib/strnlen_user.o
+  LD      drivers/media/rc/keymaps/built-in.o
+  CC      drivers/media/rc/rc-main.o
+  CC      lib/argv_split.o
+  CC      fs/proc/cmdline.o
+  CC      lib/bug.o
+  CC      fs/proc/consoles.o
+  CC      lib/cmdline.o
+  CC      fs/proc/cpuinfo.o
+  CC      lib/cpumask.o
+  CC      drivers/media/rc/ir-raw.o
+  CC      fs/proc/devices.o
+  CC      lib/ctype.o
+  CC      lib/dec_and_lock.o
+  CC      fs/proc/interrupts.o
+  CC      lib/decompress.o
+  CC      lib/decompress_inflate.o
+  CC      fs/proc/loadavg.o
+  CC      drivers/media/rc/lirc_dev.o
+  CC      lib/dump_stack.o
+  CC      lib/earlycpio.o
+  CC      fs/proc/meminfo.o
+  CC      lib/extable.o
+  CC      lib/flex_proportions.o
+  CC      fs/proc/stat.o
+  CC      drivers/media/rc/ir-nec-decoder.o
+  CC      lib/idr.o
+  CC      drivers/media/rc/ir-rc5-decoder.o
+  CC      fs/proc/uptime.o
+  CC      drivers/media/rc/ir-rc6-decoder.o
+  CC      fs/proc/version.o
+  CC      lib/int_sqrt.o
+  CC      net/core/ethtool.o
+  CC      lib/ioremap.o
+  CC      fs/proc/softirqs.o
+  CC      drivers/media/rc/ir-jvc-decoder.o
+  CC      fs/proc/namespaces.o
+  CC      lib/irq_regs.o
+  CC      lib/is_single_threaded.o
+  CC      drivers/media/rc/ir-sony-decoder.o
+  CC      lib/klist.o
+  CC      fs/proc/self.o
+  CC      drivers/media/rc/ir-rc5-sz-decoder.o
+  CC      lib/kobject.o
+  CC      fs/proc/proc_sysctl.o
+  CC      drivers/media/rc/ir-sanyo-decoder.o
+  CC      net/core/dev_addr_lists.o
+  CC      lib/kobject_uevent.o
+  CC      drivers/media/rc/ir-mce_kbd-decoder.o
+  CC      drivers/media/rc/ir-lirc-codec.o
+  CC      lib/md5.o
+  CC      net/core/dst.o
+  CC      fs/proc/proc_net.o
+  CC      lib/plist.o
+  CC      lib/prio_heap.o
+  LD      drivers/media/rc/rc-core.o
+  LD      drivers/media/rc/built-in.o
+  LD      drivers/media/tuners/built-in.o
+  LD      drivers/media/usb/b2c2/built-in.o
+  LD      drivers/media/usb/dvb-usb/built-in.o
+  LD      drivers/media/usb/dvb-usb-v2/built-in.o
+  LD      drivers/media/usb/s2255/built-in.o
+  LD      drivers/media/usb/siano/built-in.o
+  CC      fs/proc/kmsg.o
+  LD      drivers/media/usb/stkwebcam/built-in.o
+  LD      drivers/media/usb/ttusb-budget/built-in.o
+  LD      drivers/media/usb/ttusb-dec/built-in.o
+  LD      drivers/media/usb/zr364xx/built-in.o
+  CC      lib/proportions.o
+  LD      drivers/media/usb/built-in.o
+  CC      net/core/netevent.o
+  LD      drivers/media/built-in.o
+  CC      drivers/misc/pmem.o
+  CC      fs/proc/page.o
+  CC      lib/radix-tree.o
+  CC      net/core/neighbour.o
+  LD      fs/proc/proc.o
+  LD      fs/proc/built-in.o
+  LD      fs/quota/built-in.o
+  CC      fs/ramfs/inode.o
+  CC      drivers/misc/uid_stat.o
+  LD      drivers/misc/carma/built-in.o
+  LD      drivers/misc/cb710/built-in.o
+  CC      fs/ramfs/file-mmu.o
+  LD      drivers/misc/eeprom/built-in.o
+  CC      drivers/misc/huaqin/hardwareinfo/hardwareinfo.o
+  CC      lib/ratelimit.o
+  CC      lib/rbtree.o
+In file included from drivers/misc/huaqin/hardwareinfo/../../../input/touchscreen/mediatek/tpd.h:14:0,
+                 from drivers/misc/huaqin/hardwareinfo/hardwareinfo.c:62:
+include/mach/mt_gpio.h:15:29: fatal error: cust_gpio_usage.h: No such file or directory
+ #include <cust_gpio_usage.h>
+                             ^
+compilation terminated.
+  LD      fs/ramfs/ramfs.o
+  LD      fs/ramfs/built-in.o
+  CC      fs/sysfs/inode.o
+  CC      lib/reciprocal_div.o
+  CC      lib/rwsem-spinlock.o
+  CC      fs/sysfs/file.o
+  CC      lib/sha1.o
+make[4]: *** [drivers/misc/huaqin/hardwareinfo/hardwareinfo.o] Error 1
+make[3]: *** [drivers/misc/huaqin/hardwareinfo] Error 2
+make[2]: *** [drivers/misc/huaqin] Error 2
+make[1]: *** [drivers/misc] Error 2
+make: *** [drivers] Error 2
+make: *** Waiting for unfinished jobs....
+  CC      net/ethernet/eth.o
+  CC      lib/show_mem.o
+  CC      fs/sysfs/dir.o
+  CC      net/core/rtnetlink.o
+  CC      lib/string.o
+  LD      net/ethernet/built-in.o
+  CC      net/ipv4/route.o
+  CC      lib/timerqueue.o
+  CC      fs/sysfs/symlink.o
+  CC      lib/vsprintf.o
+  CC      fs/sysfs/mount.o
+  CC      fs/sysfs/bin.o
+  CC      net/core/utils.o
+  CC      fs/sysfs/group.o
+  CC      net/ipv4/inetpeer.o
+  GEN     lib/crc32table.h
+  AR      lib/lib.a
+  CC      lib/crc32.o
+  LD      fs/sysfs/built-in.o
+  CC      fs/eventpoll.o
+  CC      net/core/link_watch.o
+  LD      lib/built-in.o
+  CC      net/ipv6/af_inet6.o
+  CC      net/ipv4/protocol.o
+  CC      net/core/filter.o
+  CC      fs/anon_inodes.o
+  CC      net/ipv4/ip_input.o
+  CC      fs/signalfd.o
+  CC      net/ipv6/anycast.o
+  CC      net/core/sock_diag.o
+  CC      fs/timerfd.o
+  CC      net/ipv4/ip_fragment.o
+  CC      net/core/dev_ioctl.o
+  CC      net/ipv6/ip6_output.o
+  CC      fs/eventfd.o
+  CC      net/core/flow.o
+  CC      net/ipv4/ip_forward.o
+  CC      net/core/net-sysfs.o
+  CC      fs/aio.o
+  CC      net/ipv4/ip_options.o
+  CC      net/core/net-procfs.o
+  CC      fs/locks.o
+  CC      net/ipv6/ip6_input.o
+  CC      net/core/fib_rules.o
+  CC      net/ipv4/ip_output.o
+  CC      net/ipv6/addrconf.o
+  CC      fs/binfmt_script.o
+  CC      net/core/net-traces.o
+  CC      fs/binfmt_elf.o
+  CC      net/ipv4/ip_sockglue.o
+  LD      net/core/built-in.o
+  CC      net/key/af_key.o
+  CC      fs/mbcache.o
+  CC      net/ipv4/inet_hashtables.o
+  CC      fs/posix_acl.o
+  CC      net/ipv6/addrlabel.o
+  CC      fs/xattr_acl.o
+  CC      fs/generic_acl.o
+  CC      net/ipv4/inet_timewait_sock.o
+  CC      fs/coredump.o
+  LD      net/key/built-in.o
+  CC      net/llc/llc_core.o
+  CC      net/ipv6/route.o
+  CC      net/ipv4/inet_connection_sock.o
+  CC      net/llc/llc_input.o
+  CC      fs/drop_caches.o
+  CC      net/llc/llc_output.o
+  CC      fs/dcookies.o
+  LD      net/llc/llc.o
+  LD      net/llc/built-in.o
+  CC      net/netfilter/core.o
+  CC      net/ipv4/tcp.o
+  LD      fs/built-in.o
+  CC      net/netfilter/nf_log.o
+  CC      net/ipv6/ip6_fib.o
+  CC      net/ipv6/ipv6_sockglue.o
+  CC      net/netfilter/nf_queue.o
+  CC      net/ipv6/ndisc.o
+  CC      net/netlink/af_netlink.o
+  CC      net/netfilter/nf_sockopt.o
+  CC      net/ipv4/tcp_input.o
+  CC      net/netfilter/nf_conntrack_core.o
+  CC      net/ipv6/udp.o
+  CC      net/netlink/genetlink.o
+  CC      net/netfilter/nf_conntrack_standalone.o
+  LD      net/netlink/built-in.o
+  CC      net/packet/af_packet.o
+  CC      net/netfilter/nf_conntrack_expect.o
+  CC      net/ipv6/udplite.o
+  CC      net/netfilter/nf_conntrack_helper.o
+  CC      net/ipv6/raw.o
+  CC      net/ipv4/tcp_output.o
+  CC      net/netfilter/nf_conntrack_proto.o
+  LD      net/packet/built-in.o
+  CC      net/sched/sch_generic.o
+  CC      net/ipv6/icmp.o
+  CC      net/netfilter/nf_conntrack_l3proto_generic.o
+  CC      net/netfilter/nf_conntrack_proto_generic.o
+  CC      net/ipv6/mcast.o
+  CC      net/sched/sch_mq.o
+  CC      net/ipv4/tcp_timer.o
+  CC      net/netfilter/nf_conntrack_proto_tcp.o
+  CC      net/sched/sch_api.o
+  CC      net/ipv4/tcp_ipv4.o
+  CC      net/netfilter/nf_conntrack_proto_udp.o
+  CC      net/ipv6/reassembly.o
+  CC      net/sched/sch_blackhole.o
+  CC      net/netfilter/nf_conntrack_extend.o
+  CC      net/sched/cls_api.o
+  CC      net/netfilter/nf_conntrack_acct.o
+  CC      net/ipv6/tcp_ipv6.o
+  CC      net/sched/act_api.o
+  CC      net/netfilter/nf_conntrack_ecache.o
+  CC      net/ipv4/tcp_minisocks.o
+  CC      net/netfilter/nf_nat_core.o
+  CC      net/sched/act_police.o
+  CC      net/ipv4/tcp_cong.o
+  CC      net/ipv6/ping.o
+  CC      net/sched/act_mirred.o
+  CC      net/ipv4/tcp_metrics.o
+  CC      net/netfilter/nf_nat_proto_unknown.o
+  CC      net/ipv6/exthdrs.o
+  CC      net/netfilter/nf_nat_proto_common.o
+  CC      net/sched/act_ipt.o
+  CC      net/netfilter/nf_nat_proto_udp.o
+  CC      net/ipv4/tcp_fastopen.o
+  CC      net/sched/sch_fifo.o
+  CC      net/ipv6/datagram.o
+  CC      net/netfilter/nf_nat_proto_tcp.o
+  CC      net/ipv4/datagram.o
+  CC      net/sched/sch_htb.o
+  CC      net/netfilter/nf_nat_helper.o
+  CC      net/ipv6/ip6_flowlabel.o
+  CC      net/ipv4/raw.o
+  CC      net/netfilter/nfnetlink_queue_core.o
+  CC      net/sched/sch_ingress.o
+  CC      net/ipv6/inet6_connection_sock.o
+net/netfilter/nfnetlink_queue_core.c: In function 'nfqnl_zcopy':
+net/netfilter/nfnetlink_queue_core.c:264:2: warning: passing argument 1 of 'skb_orphan_frags' discards 'const' qualifier from pointer target type [enabled by default]
+  if (unlikely(skb_orphan_frags(from, GFP_ATOMIC))) {
+  ^
+In file included from net/netfilter/nfnetlink_queue_core.c:18:0:
+include/linux/skbuff.h:1922:19: note: expected 'struct sk_buff *' but argument is of type 'const struct sk_buff *'
+ static inline int skb_orphan_frags(struct sk_buff *skb, gfp_t gfp_mask)
+                   ^
+net/netfilter/nfnetlink_queue_core.c:265:3: warning: passing argument 1 of 'skb_tx_error' discards 'const' qualifier from pointer target type [enabled by default]
+   skb_tx_error(from);
+   ^
+In file included from net/netfilter/nfnetlink_queue_core.c:18:0:
+include/linux/skbuff.h:622:13: note: expected 'struct sk_buff *' but argument is of type 'const struct sk_buff *'
+ extern void skb_tx_error(struct sk_buff *skb);
+             ^
+  CC      net/ipv4/udp.o
+  CC      net/sched/cls_u32.o
+  CC      net/ipv6/sysctl_net_ipv6.o
+  CC      net/netfilter/nfnetlink.o
+  CC      net/sched/cls_fw.o
+  CC      net/ipv6/ip6mr.o
+  LD      net/netfilter/nfnetlink_queue.o
+  CC      net/netfilter/nfnetlink_log.o
+  CC      net/sched/cls_flow.o
+  CC      net/ipv4/udplite.o
+  LD      net/netfilter/nf_conntrack.o
+  CC      net/netfilter/nf_conntrack_proto_gre.o
+  CC      net/ipv4/arp.o
+  LD      net/sched/built-in.o
+  CC      net/ipv6/xfrm6_policy.o
+  CC      net/ipv6/xfrm6_state.o
+  CC      net/netfilter/nf_conntrack_proto_udplite.o
+  CC      net/ipv4/icmp.o
+  CC      net/ipv6/xfrm6_input.o
+  CC      net/unix/af_unix.o
+  CC      net/netfilter/nf_conntrack_netlink.o
+  CC      net/ipv6/xfrm6_output.o
+net/unix/af_unix.c:150:31: warning: 'gunix_socket_track_aee_entry' defined but not used [-Wunused-variable]
+ static struct proc_dir_entry *gunix_socket_track_aee_entry = NULL;
+                               ^
+  CC      net/ipv4/devinet.o
+  CC      net/ipv6/netfilter.o
+  CC      net/unix/garbage.o
+  CC      net/ipv6/fib6_rules.o
+  CC      net/netfilter/nf_conntrack_ftp.o
+  CC      net/ipv4/af_inet.o
+  CC      net/unix/sysctl_net_unix.o
+  CC      net/ipv6/proc.o
+  CC      net/netfilter/nf_conntrack_pptp.o
+  LD      net/unix/unix.o
+  LD      net/unix/built-in.o
+  CC      net/wireless/core.o
+  CC      net/ipv6/syncookies.o
+  CC      net/netfilter/nf_conntrack_sip.o
+  CC      net/ipv4/igmp.o
+  CC      net/ipv6/ah6.o
+  CC      net/wireless/sysfs.o
+  CC      net/ipv6/esp6.o
+  CC      net/netfilter/nf_conntrack_tftp.o
+  CC      net/wireless/radiotap.o
+  CC      net/ipv4/fib_frontend.o
+  LD      net/netfilter/nf_nat.o
+  CC      net/netfilter/nf_nat_proto_udplite.o
+  CC      net/wireless/util.o
+  CC      net/ipv6/ipcomp6.o
+  CC      net/netfilter/nf_nat_ftp.o
+  CC      net/ipv6/xfrm6_tunnel.o
+  CC      net/netfilter/nf_nat_sip.o
+  CC      net/ipv4/fib_semantics.o
+  CC      net/wireless/reg.o
+  CC      net/ipv6/tunnel6.o
+  CC      net/netfilter/nf_nat_tftp.o
+  CC      net/ipv6/xfrm6_mode_transport.o
+  CC      net/ipv4/fib_trie.o
+  CC      net/netfilter/nf_tproxy_core.o
+  CC      net/wireless/scan.o
+  CC      net/ipv6/xfrm6_mode_tunnel.o
+  CC      net/netfilter/x_tables.o
+  CC      net/ipv6/xfrm6_mode_ro.o
+  CC      net/ipv6/xfrm6_mode_beet.o
+  CC      net/ipv4/inet_fragment.o
+  CC      net/netfilter/xt_tcpudp.o
+  CC      net/wireless/nl80211.o
+  CC      net/ipv6/mip6.o
+  CC      net/ipv4/ping.o
+  CC      net/netfilter/xt_mark.o
+  CC      net/netfilter/xt_connmark.o
+  CC      net/ipv6/netfilter/ip6_tables.o
+  CC      net/ipv4/ip_tunnel.o
+  CC      net/netfilter/xt_nat.o
+  CC      net/netfilter/xt_CLASSIFY.o
+  CC      net/ipv6/netfilter/ip6table_filter.o
+  CC      net/netfilter/xt_HL.o
+  CC      net/ipv4/sysctl_net_ipv4.o
+  CC      net/ipv6/netfilter/ip6table_mangle.o
+  CC      net/netfilter/xt_NETMAP.o
+  CC      net/ipv6/netfilter/ip6table_raw.o
+  CC      net/ipv4/sysfs_net_ipv4.o
+  CC      net/netfilter/xt_NFLOG.o
+  CC      net/ipv6/netfilter/nf_conntrack_l3proto_ipv6.o
+  CC      net/ipv4/proc.o
+  CC      net/netfilter/xt_NFQUEUE.o
+  CC      net/ipv6/netfilter/nf_conntrack_proto_icmpv6.o
+  CC      net/ipv4/fib_rules.o
+  CC      net/netfilter/xt_REDIRECT.o
+  CC      net/ipv6/netfilter/nf_defrag_ipv6_hooks.o
+  CC      net/ipv4/ipmr.o
+  CC      net/netfilter/xt_TCPMSS.o
+  CC      net/ipv6/netfilter/nf_conntrack_reasm.o
+  CC      net/netfilter/xt_IDLETIMER.o
+  CC      net/ipv6/netfilter/ip6t_frag.o
+  CC      net/netfilter/xt_connbytes.o
+  CC      net/wireless/mlme.o
+  CC      net/ipv6/netfilter/ip6t_ipv6header.o
+  CC      net/ipv4/ipip.o
+  CC      net/netfilter/xt_iprange.o
+  CC      net/ipv6/netfilter/ip6t_REJECT.o
+  CC      net/netfilter/xt_length.o
+  CC      net/ipv4/syncookies.o
+  CC      net/wireless/ibss.o
+  CC      net/netfilter/xt_limit.o
+  LD      net/ipv6/netfilter/nf_conntrack_ipv6.o
+  LD      net/ipv6/netfilter/nf_defrag_ipv6.o
+  LD      net/ipv6/netfilter/built-in.o
+  CC      net/ipv6/sit.o
+  CC      net/ipv4/ah4.o
+  CC      net/netfilter/xt_mac.o
+  CC      net/wireless/sme.o
+  CC      net/netfilter/xt_multiport.o
+  CC      net/ipv4/esp4.o
+  CC      net/ipv6/ip6_tunnel.o
+  CC      net/netfilter/xt_physdev.o
+  CC      net/ipv4/ipcomp.o
+  CC      net/wireless/chan.o
+  CC      net/netfilter/xt_policy.o
+  CC      net/ipv4/xfrm4_tunnel.o
+  CC      net/netfilter/xt_qtaguid_print.o
+  CC      net/wireless/ethtool.o
+  CC      net/ipv6/addrconf_core.o
+  CC      net/netfilter/xt_qtaguid.o
+  CC      net/ipv4/xfrm4_mode_beet.o
+  CC      net/ipv6/exthdrs_core.o
+  CC      net/wireless/mesh.o
+  CC      net/ipv4/tunnel4.o
+  CC      net/ipv6/ip6_checksum.o
+  CC      net/ipv4/xfrm4_mode_transport.o
+  CC      net/wireless/ap.o
+  CC      net/ipv6/ip6_icmp.o
+  CC      net/netfilter/xt_quota.o
+  CC      net/ipv4/xfrm4_mode_tunnel.o
+  CC      net/wireless/trace.o
+  CC      net/ipv6/output_core.o
+  CC      net/netfilter/xt_quota2.o
+  CC      net/ipv6/protocol.o
+  CC      net/ipv4/ipconfig.o
+  CC      net/netfilter/xt_realm.o
+  CC      net/netfilter/xt_recent.o
+  CC      net/ipv6/ip6_offload.o
+  CC      net/ipv6/tcpv6_offload.o
+  CC      net/ipv4/netfilter.o
+  CC      net/netfilter/xt_socket.o
+  CC      net/ipv6/udp_offload.o
+  CC      net/ipv4/netfilter/nf_conntrack_l3proto_ipv4_compat.o
+  CC      net/netfilter/xt_state.o
+  CC      net/ipv6/exthdrs_offload.o
+  CC      net/ipv4/netfilter/nf_conntrack_l3proto_ipv4.o
+  CC      net/netfilter/xt_statistic.o
+  CC      net/ipv6/inet6_hashtables.o
+  CC      net/netfilter/xt_string.o
+  CC      net/ipv4/netfilter/nf_conntrack_proto_icmp.o
+  LD      net/ipv6/ipv6.o
+  CC      net/netfilter/xt_tcpmss.o
+  LD      net/ipv6/built-in.o
+  CC      net/xfrm/xfrm_policy.o
+  CC      net/ipv4/netfilter/nf_nat_l3proto_ipv4.o
+  CC      net/wireless/wext-compat.o
+  CC      net/netfilter/xt_time.o
+  CC      net/ipv4/netfilter/nf_nat_proto_icmp.o
+  CC      net/netfilter/xt_u32.o
+  CC      net/ipv4/netfilter/nf_defrag_ipv4.o
+  LD      net/netfilter/netfilter.o
+  LD      net/netfilter/built-in.o
+  CC      net/ipv4/inet_diag.o
+  CC      net/wireless/wext-sme.o
+  CC      net/ipv4/netfilter/nf_nat_pptp.o
+  CC      net/wireless/wext-core.o
+  CC      net/ipv4/netfilter/nf_nat_proto_gre.o
+  CC      net/xfrm/xfrm_state.o
+  CC      net/ipv4/tcp_diag.o
+  CC      net/wireless/wext-proc.o
+  CC      net/ipv4/netfilter/ip_tables.o
+  CC      net/ipv4/tcp_cubic.o
+  CC      net/wireless/wext-priv.o
+  CC      net/wireless/regdb.o
+  CC      net/ipv4/netfilter/iptable_filter.o
+  CC      net/ipv4/xfrm4_policy.o
+  CC      net/xfrm/xfrm_hash.o
+  LD      net/wireless/cfg80211.o
+  LD      net/wireless/built-in.o
+  CC      net/sysctl_net.o
+  CC      net/xfrm/xfrm_input.o
+  CC      net/ipv4/netfilter/iptable_mangle.o
+  CC      net/ipv4/xfrm4_state.o
+  CC      net/activity_stats.o
+  CC      net/ipv4/netfilter/iptable_nat.o
+  CC      net/xfrm/xfrm_output.o
+  CC      net/ipv4/xfrm4_input.o
+  CC      net/xfrm/xfrm_sysctl.o
+  CC      net/ipv4/netfilter/iptable_raw.o
+  CC      net/xfrm/xfrm_replay.o
+  CC      net/ipv4/xfrm4_output.o
+  CC      net/xfrm/xfrm_algo.o
+  CC      net/ipv4/netfilter/ipt_MASQUERADE.o
+  CC      net/xfrm/xfrm_ipcomp.o
+  CC      net/ipv4/netfilter/ipt_REJECT.o
+  CC      net/ipv4/netfilter/arp_tables.o
+  LD      net/ipv4/netfilter/nf_conntrack_ipv4.o
+  LD      net/ipv4/netfilter/nf_nat_ipv4.o
+  LD      net/xfrm/built-in.o
+  LD      net/ipv4/netfilter/built-in.o
+  LD      net/ipv4/built-in.o
+  LD      net/built-in.o

@@ -1,0 +1,23 @@
+nohup: ignoring input
+  CHK     include/generated/uapi/linux/version.h
+  CHK     include/generated/utsrelease.h
+  CC      scripts/mod/devicetable-offsets.s
+make[1]: `include/generated/mach-types.h' is up to date.
+  CALL    scripts/checksyscalls.sh
+  GEN     scripts/mod/devicetable-offsets.h
+  HOSTCC  scripts/mod/file2alias.o
+<stdin>:1226:2: warning: #warning syscall seccomp not implemented [-Wcpp]
+  HOSTLD  scripts/mod/modpost
+  CHK     include/generated/compile.h
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/drivers/misc/mediatek/Makefile:283: "CONFIG_TRUSTONIC_TEE_SUPPORT = "
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/drivers/misc/mediatek/fmradio/Makefile:13: feature_option="MT6627_FM"
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/drivers/misc/mediatek/fmradio/Makefile:78: MT6627_FM
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/drivers/misc/mediatek/fmradio/Makefile:102: core/fm_module.o core/fm_main.o core/fm_config.o core/fm_rds_parser.o core/fm_patch.o core/fm_utils.o core/fm_link.o core/fm_eint.o mt6627/pub/mt6627_fm_lib.o mt6627/pub/mt6627_fm_rds.o mt6627/pub/mt6627_fm_cmd.o mt6627/pub/mt6627_fm_config.o
+/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/drivers/misc/mediatek/ssw/Makefile:5: "SSW_DIR=/home/rhn/programming/projects/lenovo_tab/extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/drivers/misc/mediatek/ssw/ssw_singlessw_exist=y"
+  Kernel: arch/arm/boot/Image is ready
+  XZKERN  arch/arm/boot/compressed/piggy.xzkern
+  AS      arch/arm/boot/compressed/piggy.xzkern.o
+  LD      arch/arm/boot/compressed/vmlinux
+  OBJCOPY arch/arm/boot/zImage
+  Kernel: arch/arm/boot/zImage is ready
+BUILD_COMPLETE

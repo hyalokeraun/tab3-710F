@@ -29,3 +29,7 @@ d25f856585b9ee5a51aae81188a20c4229ecefd808e96d7e1f44f26515ab2f03  extracted/boot
 bee680053c10e537be5b41fc3babd0056896ad6307ecdea3a3503a4112850498  extracted/boot/boot.ramdisk.cpio
 cf9b13c8dca3c88ee4ed4fa32c8599c6f3b43d92c04cc5bb24906a8e9615ddbb  extracted/boot/recovery.kernel
 af545984a09471fa33919e17efe5d3a1a376e9066812796faf11a24dafa8c096  extracted/boot/recovery.ramdisk.cpio
+# M1 build artifacts (2026-12-15). Note: kernel builds embed a timestamp, so a fresh
+# rebuild will NOT match these hashes byte-for-byte — they identify the M1 release:
+ea5dceb077cce2b466d409c5372d9a8d3ecd72a19b08febe68e456ca782030c4  extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/arch/arm/boot/zImage
+be9983b978e143e4c75abcf3430905bb9e1a4a15debf4738d26f930832e2e052  extracted/src/tree/Andy-lite-wifi-OSC/kernel-3.10/vmlinux
