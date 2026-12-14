@@ -1,0 +1,126 @@
+# 08 — Worklog
+
+Chronological record of work done, session by session. Newest at the bottom. Each
+entry lists what was done, key outputs, and decisions/fixes made. Cross-references use
+F#/A#/D#/T# identifiers from the other docs.
+
+---
+
+## Session 1 — ROM extraction & tooling bootstrap
+
+**Objective:** Get the stock firmware's contents into readable form on Windows.
+
+- Extracted the stock ROM (`Stock_ROM/TB3_710F_S000028_170316_ROW_DCC_SVC/`).
+- Wrote `scripts/sparse2raw.py`; converted `system.img` → `extracted/raw/system.raw.img`
+  (**1.86 GiB**, F1). Discovered the non-standard `0xCAC3` zero-no-payload chunk via
+  `tools/chunkdump.py`.
+- Wrote `scripts/bootimg_split.py`; split boot + recovery into kernel + ramdisk (F4).
+  Ramdisks unpacked to `extracted/boot/ramdisk-boot/` (init, fstab, fstab.mt8127,
+  file_contexts, sepolicy).
+- Wrote diagnostic probes: `probe_ext4.py` (superblock/GDT), `probe_inode.py` (inode-2
+  hexdump), `probe_bootimg.py` (MTK header + gunzip-candidate scan).
+- Wrote `tools/ext4read.py` (ext4 browser/extractor). **Fixed three bugs** found by
+  empirical testing: `S_IFDIR` octal (A2), extent-header layout (A3), directory-entry
+  struct `"<IHBB"` (A5).
+- Verified: `/` lists 20 entries; `/lib` lists ~400 entries.
+
+**Decisions:** D1 (pure-Python tooling), D2 (verify empirically).
+
+---
+
+## Session 2 — Kernel-module investigation
+
+**Objective:** Answer "why does WiFi/BT/GPS/GPU work if there's no `/lib/modules`?"
+
+- Wrote `tools/list_modules.py` → `extracted/modules_listing.txt` (Python-writes-file
+  convention, D6/A6).
+- Established: **no `/lib/modules`, no `.ko` files**; the few `insmod` lines in init
+  scripts are commented out or reference missing files (harmless no-ops).
+- Concluded: drivers are **built into the kernel** (`=y`); GPU userspace libs
+  (`libMali.so`, `libEGL.so`, `libGLES*.so`) are present in `/lib`.
+- Confirmed ext4 geometry (4K blocks, 256-byte inodes, extents, no-64bit) — V1/V2.
+
+**Outcome:** This seeded the later hard confirmation (F5) that modules don't exist and
+can't be loaded.
+
+---
+
+## Session 3 — Goal reframing & source acquisition
+
+**Objective:** Clarify the end goal; obtain and verify kernel source.
+
+- Discussed the "real-time capture / game-crack" idea with the user; explained runtime
+  capture can't create drivers or unblock mainline support (no Utgard GPU driver, no
+  CONSYS WiFi driver upstream).
+- User supplied Lenovo's GPL source: `lenovo_tab3_7_essential_201601.tar.bz2` (264 MB).
+- Extracted with 7-Zip: `.tar.bz2` → `.tar` (1.23 GB) → `extracted/src/tree/`
+  (**85,403 entries**, F10).
+- Scanned for Windows reserved names: only **1** genuine (`nouveau/.../aux.c`).
+  Diagnosed the *real* extraction blockers as **49 case-collision pairs** + **long
+  paths** (A8).
+- Wrote `tools/verify_src.py` (long-path-aware audit) → `extracted/src_verify.txt`:
+  **85,353 / 85,403 on disk (99.94%)**.
+- Wrote `tools/rescue_case_variants.py`; recovered **47** skipped case-variants into
+  `extracted/src/case_variants/` → `extracted/case_variants_log.txt`.
+- Decompressed `boot.kernel` (XZ stream at **0x3bfc**, after a decoy at 0x3b14 — A10) →
+  `extracted/boot/boot.kernel.decomp` (12.2 MB). Read version: **Linux 3.10.54** (F6),
+  **correcting the earlier "3.4.67+" guess** (A4).
+- Verified source↔device match: `hq8127_tb_b2b_l_defconfig` ↔ build.prop project path;
+  tree kernel 3.10.54 ↔ firmware; `out1/.config` **SHA-256 == defconfig**; both show
+  `# CONFIG_MODULES is not set` (F5, V4).
+- Identified GPU (Mali-400/450, F7), wireless (CONSYS_8127 + MT6627 FM, F8), display
+  (hx8282, F9) from `libMali.so` strings and `.config`.
+
+**Decisions:** D3 (rebuild-from-source), D4 (vendor over mainline), D7 (7-Zip + rescue).
+
+---
+
+## Session 4 — Documentation (this session)
+
+**Objective:** Populate `docs/` with a structured, honest record + official plan.
+
+- Created the full `docs/` set:
+  - `README.md` — index, quick facts, repo layout, caveats.
+  - `00-project-charter.md` — mission, original vs revised goal, scope, constraints,
+    success criteria, risks.
+  - `01-hardware-profile.md` — verified hardware facts with source-of-truth column.
+  - `02-findings-and-analysis.md` — findings F0–F12 + open questions Q1–Q5.
+  - `03-assumptions-and-corrections.md` — A1–A10 (wrong/redirected) + V1–V5 (verified)
+    + meta-lessons.
+  - `04-tooling-inventory.md` — every script/tool, usage, status, re-run pipeline.
+  - `05-project-plan.md` — 2 routes, Phases 0–6, task tracker, milestones, risk
+    register, next actions.
+  - `06-decision-log.md` — D1–D9 (ADR-style).
+  - `07-glossary.md` — plain-English definitions.
+  - `08-worklog.md` — this file.
+- Fixed a mid-paragraph split and a table typo introduced during authoring.
+
+**Outcome:** Milestone **M0 (Understood)** documented. Next actions queued in
+`05-project-plan.md` §12 (resolve Q2/Q1/Q3, then baseline build).
+
+---
+
+## Key artifacts produced (index)
+
+| Artifact | Path | Provenance |
+|----------|------|------------|
+| Raw system image | `extracted/raw/system.raw.img` | Session 1 (F1) |
+| Split kernel/ramdisk | `extracted/boot/boot.kernel`, `*.cpio`, `ramdisk-boot/` | Session 1 (F4) |
+| Decompressed kernel | `extracted/boot/boot.kernel.decomp` | Session 3 (F6) |
+| Module listing (empty proof) | `extracted/modules_listing.txt` | Session 2 (F5) |
+| build.prop | `extracted/build.prop` | Session 3 |
+| libMali.so | `extracted/libMali.so` | Session 3 (F7) |
+| Source tree | `extracted/src/tree/Andy-lite-wifi-OSC/` | Session 3 (F10) |
+| Case-variant rescue | `extracted/src/case_variants/` + `case_variants_log.txt` | Session 3 (A8) |
+| Source verification | `extracted/src_verify.txt` | Session 3 (F10) |
+| Filesystem inventories | `extracted/inv/ls_root.txt`, `walk_full.txt` | Session 1 (F3) |
+| **Documentation set** | `docs/` | Session 4 (this) |
+
+---
+
+## Current state & immediate next step
+
+- **State:** Analysis complete; source verified; documentation in place. **M0 ✅.**
+- **Blocked on:** Open questions Q1 (bootloader unlock), Q2 (Linux/WSL2 env), Q3 (root).
+- **Next action:** Resolve **Q2/T1.1** (is a Linux build environment available?) — it
+  unblocks the entire kernel-rebuild route. See `05-project-plan.md` §12.

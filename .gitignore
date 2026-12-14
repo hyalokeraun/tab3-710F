@@ -1,0 +1,21 @@
+# === Large binaries / data artifacts (NOT tracked — see docs/09-installed-software.md) ===
+Stock_ROM/
+extracted/
+scrcpy-win64-v5.0.1/
+platform-tools-latest-windows.zip
+lenovo_tab3_7_essential_201601.tar.bz2
+*.tar.bz2
+*.tar
+*.img
+*.raw
+
+# === Python/build cruft ===
+__pycache__/
+*.pyc
+.venv*/
+venv/
+
+# === Editor/OS ===
+.vscode/
+*.swp
+.DS_Store
