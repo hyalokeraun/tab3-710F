@@ -1,0 +1,31 @@
+sparse: major=1 minor=0 blksize=4096 total_file_blocks=486400 -> raw 1.86 GiB (sparse file is 1571.7 MiB)
+  ... 72 MiB / 1900 MiB written
+  ... 128 MiB / 1900 MiB written
+  ... 195 MiB / 1900 MiB written
+  ... 256 MiB / 1900 MiB written
+  ... 325 MiB / 1900 MiB written
+  ... 384 MiB / 1900 MiB written
+  ... 461 MiB / 1900 MiB written
+  ... 512 MiB / 1900 MiB written
+  ... 577 MiB / 1900 MiB written
+  ... 640 MiB / 1900 MiB written
+  ... 729 MiB / 1900 MiB written
+  ... 768 MiB / 1900 MiB written
+  ... 834 MiB / 1900 MiB written
+  ... 896 MiB / 1900 MiB written
+  ... 962 MiB / 1900 MiB written
+  ... 1024 MiB / 1900 MiB written
+  ... 1093 MiB / 1900 MiB written
+  ... 1152 MiB / 1900 MiB written
+  ... 1216 MiB / 1900 MiB written
+  ... 1280 MiB / 1900 MiB written
+  ... 1351 MiB / 1900 MiB written
+  ... 1408 MiB / 1900 MiB written
+  ... 1475 MiB / 1900 MiB written
+  ... 1536 MiB / 1900 MiB written
+  ... 1664 MiB / 1900 MiB written
+  ... 1664 MiB / 1900 MiB written
+  ... 1792 MiB / 1900 MiB written
+  ... 1792 MiB / 1900 MiB written
+  ... 1858 MiB / 1900 MiB written
+wrote D:\vibe_coding\lenovo_tab\extracted\raw\system.raw.img (1992294400 bytes)
