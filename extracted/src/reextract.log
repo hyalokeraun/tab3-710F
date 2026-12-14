@@ -1,0 +1,27 @@
+nohup: ignoring input
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/insert.iterators/insert.iter.ops/insert.iter.opEQ: Cannot create symlink to ‘insert.iter.op=’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/insert.iterators/front.insert.iter.ops/front.insert.iter.opEQ: Cannot create symlink to ‘front.insert.iter.op=’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/insert.iterators/back.insert.iter.ops/back.insert.iter.opEQ: Cannot create symlink to ‘back.insert.iter.op=’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/reverse.iterators/reverse.iter.ops/reverse.iter.opgtEQ: Cannot create symlink to ‘reverse.iter.opgt=’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/reverse.iterators/reverse.iter.ops/reverse.iter.op-EQ: Cannot create symlink to ‘reverse.iter.op-=’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/reverse.iterators/reverse.iter.ops/reverse.iter.opEQ: Cannot create symlink to ‘reverse.iter.op=’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/reverse.iterators/reverse.iter.ops/reverse.iter.opEQEQ: Cannot create symlink to ‘reverse.iter.op==’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/reverse.iterators/reverse.iter.ops/reverse.iter.op!EQ: Cannot create symlink to ‘reverse.iter.op!=’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/reverse.iterators/reverse.iter.ops/reverse.iter.opltEQ: Cannot create symlink to ‘reverse.iter.oplt=’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/reverse.iterators/reverse.iter.ops/reverse.iter.op+EQ: Cannot create symlink to ‘reverse.iter.op+=’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/move.iterators/move.iter.ops/move.iter.op.-EQ: Cannot create symlink to ‘move.iter.op.-=’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/move.iterators/move.iter.ops/move.iter.op.+EQ: Cannot create symlink to ‘move.iter.op.+=’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/move.iterators/move.iter.ops/move.iter.opEQ: Cannot create symlink to ‘move.iter.op=’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/strings/basic.string/string.nonmembers/string_opltEQ: Cannot create symlink to ‘string_oplt=’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/strings/basic.string/string.nonmembers/string_operatorEQEQ: Cannot create symlink to ‘string_operator==’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/strings/basic.string/string.nonmembers/string_opgtEQ: Cannot create symlink to ‘string_opgt=’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/strings/basic.string/string.nonmembers/string_op!EQ: Cannot create symlink to ‘string_op!=’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/stream.iterators/istreambuf.iterator/istreambuf.iterator_opEQEQ: Cannot create symlink to ‘istreambuf.iterator_op==’: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/stream.iterators/istreambuf.iterator/istreambuf.iterator_op!EQ: Cannot create symlink to ‘istreambuf.iterator_op!=’: File exists
+tar: Andy-lite-wifi-OSC/kernel-3.10/arch/arm/boot/dts/include/dt-bindings: Cannot open: File exists
+tar: Andy-lite-wifi-OSC/hardware/mediatek/wlan/wlan/wpa_supplicant_8/wpa_supplicant/src: Cannot open: File exists
+tar: Andy-lite-wifi-OSC/hardware/mediatek/wlan/wlan/wpa_supplicant_8/hostapd/src: Cannot open: File exists
+tar: Andy-lite-wifi-OSC/external/wpa_supplicant_8/wpa_supplicant_8/wpa_supplicant/src: Cannot open: File exists
+tar: Andy-lite-wifi-OSC/external/wpa_supplicant_8/wpa_supplicant_8/hostapd/src: Cannot open: File exists
+tar: Andy-lite-wifi-OSC/ndk/sources/android/crazy_linker/minitest: Cannot open: File exists
+tar: Exiting with failure status due to previous errors

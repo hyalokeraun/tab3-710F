@@ -31,13 +31,13 @@ boots — proving the toolchain before any modification.
 
 ---
 
-## 2. Current status snapshot (2026-12-14)
+## 2. Current status snapshot (2026-12-15)
 
 | Phase | Title | Status |
 |-------|-------|--------|
 | 0 | Analysis & source verification | ✅ Done |
-| 1 | Build environment (Linux/WSL2 + toolchain) | ⬜ Not started |
-| 2 | Baseline kernel build (unmodified) | ⬜ Not started |
+| 1 | Build environment (Linux/WSL2 + toolchain) | ✅ Done 2026-12-15 — native Linux host, rootless podman `tab3build` (Ubuntu 14.04, gcc 4.8.4). No WSL2 needed. |
+| 2 | Baseline kernel build (unmodified) | ✅ Done 2026-12-15 — zImage built: **3.10.54**, gcc 4.8.4, SMP PREEMPT; `.config` ≡ `out1/.config` (needed F14 glue fix) |
 | 3 | Boot image repack + flash + verify | ⬜ Not started |
 | 4 | Linux userland on device | ⬜ Not started |
 | 5 | Kernel customization (modules/drivers) | ⬜ Not started |
@@ -67,7 +67,7 @@ boots — proving the toolchain before any modification.
 
 ---
 
-## 4. Phase 1 — Build environment ⬜ NOT STARTED
+## 4. Phase 1 — Build environment ✅ DONE (2026-12-15)
 
 **Goal:** A Linux environment capable of compiling the MT8127 kernel.
 
@@ -76,33 +76,33 @@ is **Linux-only**. Windows cannot run it natively (charter constraint).
 
 | Task | ID | Status | Notes |
 |------|----|--------|-------|
-| Confirm/enable WSL2 (or provision a Linux host/VM) | T1.1 | ⬜ | Resolves open question Q2 |
-| Install build deps (gcc-multilib, make, bc, bison, flex, libssl-dev, etc.) | T1.2 | ⬜ | Standard kernel-build packages |
-| Obtain an ARM cross-toolchain (gcc 4.8-era, `arm-linux-gnueabi`/`arm-eabi`) | T1.3 | ⬜ | Tree ships only `arm-none-eabi` (bare-metal) — insufficient (F10) |
-| Copy/clone source tree into the Linux environment | T1.4 | ⬜ | From `extracted/src/tree/` |
-| Verify toolchain runs (`arm-linux-gnueabi-gcc --version`) | T1.5 | ⬜ | Smoke test |
+| Confirm/enable WSL2 (or provision a Linux host/VM) | T1.1 | ✅ | Native Arch Linux host — Q2 resolved; no WSL2 needed |
+| Install build deps (gcc-multilib, make, bc, bison, flex, libssl-dev, etc.) | T1.2 | ✅ | Inside podman container `tab3build` (ubuntu:14.04): build-essential, bc, bison, flex, libssl-dev |
+| Obtain an ARM cross-toolchain (gcc 4.8-era, `arm-linux-gnueabi`/`arm-eabi`) | T1.3 | ✅ | trusty `gcc-arm-linux-gnueabihf` = **gcc 4.8.4** — exact era match (D10). Tree's bundled `arm-none-eabi` 4.7 confirmed insufficient (F10) |
+| Copy/clone source tree into the Linux environment | T1.4 | ✅ | Re-extracted natively on Linux: **85,403/85,403 (100%)** (F13); mounted into container |
+| Verify toolchain runs (`arm-linux-gnueabi-gcc --version`) | T1.5 | ✅ | gcc 4.8.4 cross + host, make 3.81, binutils 2.24 — all verified |
 
 **Phase 1 exit criteria:** `make ... hq8127_tb_b2b_l_defconfig` succeeds and a cross
 compiler is present.
 
-**Decision gate G1:** *Is a Linux environment available?* If **no**, the entire Route A
-(kernel rebuild) is blocked; fall back to Route B only. Resolve T1.1 first.
+**Decision gate G1:** ~~*Is a Linux environment available?*~~ **RESOLVED 2026-12-15:**
+native Linux host + rootless podman trusty container (D10). Route A unblocked.
 
 ---
 
-## 5. Phase 2 — Baseline kernel build (unmodified) ⬜ NOT STARTED
+## 5. Phase 2 — Baseline kernel build (unmodified) ✅ DONE (2026-12-15)
 
 **Goal:** Prove the toolchain by building the **stock** kernel *exactly as Lenovo
 configured it*, before changing anything.
 
 | Task | ID | Status | Notes |
 |------|----|--------|-------|
-| Build with `hq8127_tb_b2b_l_defconfig` | T2.1 | ⬜ | Must complete without errors |
-| Confirm output is a 3.10.54 ARM zImage | T2.2 | ⬜ | Compare `Linux version` string to F6 |
-| Sanity-check built `.config` vs `out1/.config` | T2.3 | ⬜ | Should match (both == defconfig) |
+| Build with `hq8127_tb_b2b_l_defconfig` | T2.1 | ✅ | `make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- MTK_PROJECT=hq8127_tb_b2b_l -j2` in `tab3build`. Required restored glue `hq8127_tb_b2b_l_mtk_cust.mak` (F14). Use **-j2**: -j4 OOMed at the xzkern stage (host has 3.7 GiB RAM) |
+| Confirm output is a 3.10.54 ARM zImage | T2.2 | ✅ | `arch/arm/boot/zImage` (3.8 MB; `file`: ARM zImage little-endian); `UTS_RELEASE "3.10.54"`; version string matches F6: 3.10.54, gcc 4.8.4 (Ubuntu/Linaro 14.04.1), SMP PREEMPT |
+| Sanity-check built `.config` vs `out1/.config` | T2.3 | ✅ | SHA-256 identical: `.config` ≡ defconfig ≡ `out1/.config` (`4eb07d62...`) — re-confirms V4 on Linux |
 | (Optional) Compare rebuilt kernel to stock `boot.kernel` | T2.4 | ⬜ | Not byte-identical expected, but version/config should align |
 
-**Phase 2 exit criteria:** A zImage builds from unmodified source with the vendor config.
+**Phase 2 exit criteria:** ~~A zImage builds from unmodified source with the vendor config.~~ **MET 2026-12-15.**
 
 **Why "unmodified" first:** Isolates toolchain problems from config problems. If the
 baseline build fails, the issue is the environment (Phase 1), not our changes.
@@ -182,7 +182,7 @@ exercise with no expectation of GPU/WiFi. Not tracked further.
 | Milestone | Definition of done | Depends on | Status |
 |-----------|--------------------|-----------|--------|
 | **M0 — Understood** | Device + source fully characterized & documented | — | ✅ |
-| **M1 — Can build** | Stock kernel compiles in our Linux env | Phase 1 | ⬜ |
+| **M1 — Can build** | Stock kernel compiles in our Linux env | Phase 1 | ✅ 2026-12-15 |
 | **M2 — Can boot** | Rebuilt kernel boots on device | M1, G2 | ⬜ |
 | **M3 — Can use Linux** | `apt`-installable Linux userland running | M2 *or* Route B | ⬜ |
 | **M4 — Can extend** | A self-built `.ko` module loads on device | M2 | ⬜ |
@@ -197,8 +197,8 @@ exercise with no expectation of GPU/WiFi. Not tracked further.
 |------|-----------|--------|------------|--------|
 | Bootloader not unlockable | Medium | Kills Route A flashing | Pivot to Route B (proot) | Open (Q1/T3.3) |
 | Bricking during flash | Medium | Device unusable | Keep stock images; fastboot only; recovery plan | Managed (Phase 3) |
-| Toolchain/version mismatch | High | Build fails | Pin gcc 4.8-era toolchain in WSL2 | Open (T1.3) |
-| No Linux env on machine | Medium | Blocks Route A | Provision WSL2/VM | Open (Q2/T1.1) |
+| Toolchain/version mismatch | High | Build fails | Pinned trusty container, gcc 4.8.4 (D10) — baseline build in progress | Mitigated (T1.3 ✅) |
+| No Linux env on machine | Medium | Blocks Route A | Native Arch Linux host | ✅ Closed (Q2/T1.1) |
 | WiFi driver missing after rebuild | Low | No wireless | Source has CONSYS_8127 driver; verify config | Low risk (F8) |
 | Effort exceeds payoff | Medium | Project stalls | Phase gating; stop at any usable milestone | Managed |
 
@@ -206,11 +206,12 @@ exercise with no expectation of GPU/WiFi. Not tracked further.
 
 ## 12. Immediate next actions (ordered)
 
-1. **T1.1 / Q2** — Check whether WSL2 or a Linux host is available. *(Unblocks everything.)*
-2. **T3.3 / Q1** — Research TB3-710F bootloader unlock method. *(Gates Route A flashing.)*
-3. **T4.1 / Q3** — Check device root status. *(Chooses Route B sub-route.)*
-4. **T1.3** — Source/pin an ARM cross-toolchain compatible with kernel 3.10 / gcc 4.8.
-5. **T2.1** — First baseline kernel build attempt.
+1. ~~**T1.1 / Q2**~~ ✅ Done 2026-12-15 — native Arch Linux host; rootless podman trusty container (D10).
+2. ~~**T1.3**~~ ✅ Done — trusty `gcc-arm-linux-gnueabihf` 4.8.4 in container (D10).
+3. ~~**T2.1/T2.2**~~ ✅ Done 2026-12-15 — zImage built & verified (3.10.54, gcc 4.8.4). **M1 reached.**
+4. **T3.3 / Q1** — mtkclient path identified (D11); confirm on-device when the tablet is available.
+5. **T4.1 / Q3** — Check device root status. *(Chooses Route B sub-route.)*
+6. (Optional) Custom kernel-only gcc toolchain (crosstool-NG, no glibc) to retire the EOL-container dependency — D10 follow-up.
 
 > Update this document's status markers (⬜/🟨/✅/⛔/❌) as tasks complete, and append
 > entries to `08-worklog.md`.

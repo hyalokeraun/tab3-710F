@@ -2,8 +2,9 @@
 
 > **Project codename:** `tab3linux`
 > **Target device:** Lenovo Tab 3 7 Essential (model **TB3-710F**)
-> **Status:** Analysis & source-verification phase complete. Ready to begin kernel build.
-> **Last updated:** 2026-12-14
+> **Status:** Phase 1 (build environment) ✅ complete — rootless podman Ubuntu 14.04
+> container with gcc 4.8.4 (`tab3build`). Phase 2 (baseline kernel build) ✅ complete — zImage 3.10.54 built & verified.
+> **Last updated:** 2026-12-15 (Linux migration session)
 
 This folder is the single source of truth for the project. It records **what we
 know**, **how we know it**, **what we got wrong and fixed**, and **what we plan to
@@ -94,7 +95,10 @@ lenovo_tab/
    unless drivers are written from scratch. See `02-findings` §"Mainline feasibility".
 2. **The stock kernel cannot load modules.** Do not plan around "extracting `.ko`
    files" — they do not exist. See `03-assumptions` §A1.
-3. **Windows is the wrong OS for building.** The MTK build system is Linux-only.
-   A Linux environment (WSL2 recommended) is required to compile. See `05-project-plan`.
-4. All file paths in these docs are given as **absolute Windows paths** under
-   `D:\vibe_coding\lenovo_tab\` unless stated otherwise.
+3. **Building requires Linux — now satisfied.** The host is native Arch Linux; the
+   era-pinned toolchain (gcc 4.8.4) lives in a rootless podman Ubuntu 14.04 container
+   (`tab3build`). Host gcc 16 cannot build a 3.10 kernel. See D10 and
+   `09-installed-software.md`.
+4. Paths in older doc sections refer to the pre-migration Windows layout; the
+   project now lives at `/home/rhn/programming/projects/lenovo_tab/` on the Linux
+   host. Historical sections are kept as-is.

@@ -100,6 +100,46 @@ can't be loaded.
 
 ---
 
+## Session 5 — Linux migration, build environment & baseline kernel build (2026-12-15)
+
+**Objective:** Pick the project up on the new Linux host; resolve Q2; stand up the
+toolchain; start the Phase 2 baseline kernel build.
+
+- **Environment:** Arch Linux host (gcc 16 — cannot build 3.10). Rootless **podman**
+  available → pinned build container `tab3build` from `ubuntu:14.04` (trusty):
+  gcc 4.8.4 host+cross, make 3.81, binutils 2.24 (D10). Q2 **resolved** — no WSL2 needed.
+  Trusty quirks: still served by archive.ubuntu.com (NOT old-releases.ubuntu.com);
+  base-image ESM apt list had to be removed for `apt-get update` to work.
+- **Git hygiene:** initialized repo; blobs gitignored + SHA-256 manifest
+  `docs/checksums.sha256` (D12); docs/scripts/tools normalized to LF + `.gitattributes`.
+- **Source tree repaired to 100%:** re-extracted the 1.2 GB tar natively on Linux →
+  **85,403/85,403** (was 85,353/85,403 on Windows). `verify_src.py` rewritten for Linux.
+  Discovered **F13**: the Lenovo tar contains 25 unextractable broken-symlink members
+  (Dec-2015 overlay colliding with Sep-2015 real files) — evidence in
+  `extracted/src/archive_defect_symlinks.txt`. The `case_variants/` workaround is retired.
+- **Phase 1 (T1.1–T1.5) ✅:** toolchain verified in container; `hq8127_tb_b2b_l_defconfig`
+  generated `.config` — SHA-256 **identical** to `out1/.config` and to the defconfig
+  (T2.3 ✅; re-confirms V4 on Linux).
+- **Phase 2 (T2.1) 🟨:** first full build hit exactly one error — **F14**: the lite
+  release omits the generated `hq8127_tb_b2b_l_mtk_cust.mak` build glue, so
+  `drivers/misc/huaqin/hardwareinfo` couldn't find `<cust_gpio_usage.h>`. Restored the
+  glue file (paths hardcoded — CONFIG vars don't exist until Makefile line 546, after the
+  line-393 include of the cust mak); targeted object now compiles; full incremental
+  build running (`/tmp/kernel_build3.log`).
+- **Q1 research (D11):** SP Flash Tool is Windows-only; **mtkclient** (Linux, BROM mode:
+  vol± + power) identified as the flashing path, including boot-partition backup.
+  On-device confirmation pending (needs the physical tablet).
+- **Docs:** added `09-installed-software.md` (install/uninstall manifest — user
+  requirement: everything installed must be recorded and removable), F13/F14, D10–D12,
+  Q2 resolution, plan + worklog updates.
+
+**Outcome:** Milestone **M1 (Can build)** ✅ REACHED 2026-12-15 —
+`arch/arm/boot/zImage` (3.8 MB): `Linux version 3.10.54 (gcc version 4.8.4
+(Ubuntu/Linaro 4.8.4-2ubuntu1~14.04.1)) #1 SMP PREEMPT`, `UTS_RELEASE "3.10.54"`,
+`file` confirms ARM zImage; `.config` unchanged (`4eb07d62...`). Build note:
+`-j4` OOMed at the xzkern/zImage stage (host has 3.7 GiB RAM) — use **`-j2`**;
+the final incremental pass completed with zero errors.
+
 ## Key artifacts produced (index)
 
 | Artifact | Path | Provenance |
@@ -120,7 +160,8 @@ can't be loaded.
 
 ## Current state & immediate next step
 
-- **State:** Analysis complete; source verified; documentation in place. **M0 ✅.**
-- **Blocked on:** Open questions Q1 (bootloader unlock), Q2 (Linux/WSL2 env), Q3 (root).
-- **Next action:** Resolve **Q2/T1.1** (is a Linux build environment available?) — it
-  unblocks the entire kernel-rebuild route. See `05-project-plan.md` §12.
+- **State:** Phase 1 ✅, Phase 2 ✅ — **M0 ✅, M1 ✅** (zImage 3.10.54 built & verified).
+- **Blocked on:** Q1 (on-device mtkclient confirmation) and Q3 (root) — both need the
+  physical tablet over USB.
+- **Next action:** Device phase — mtkclient install + BROM confirmation + stock boot
+  backup (Q1), root check (Q3). Needs the physical tablet. See `05-project-plan.md` §12.

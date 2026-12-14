@@ -101,6 +101,54 @@ it this way" record, complementary to `03-assumptions` (the "what we got wrong" 
 - **Consequences:** (+) Prevents bricking and dead-ends. (−) Progress on Route A is
   blocked until Q1 is answered.
 
+## D10. Pinned build container: rootless podman + Ubuntu 14.04 (gcc 4.8.4)
+
+- **Context:** The host is Arch Linux with gcc 16 — far too new to build a 3.10 kernel
+  (the risk-register item "toolchain/version mismatch", rated High). Lenovo built with
+  "gcc 4.8". Alternatives considered: Linaro 4.9 tarball on the host (host-gcc-16 would
+  still break kernel build scripts), crosstool-NG custom build (hours, glibc bootstrap
+  pitfalls), host `gcc48` AUR packages (unmaintained).
+- **Decision:** Build inside a **rootless podman container from `ubuntu:14.04`** (trusty):
+  gcc 4.8.4 host + `gcc-arm-linux-gnueabihf` 4.8.4 cross, make 3.81, binutils 2.24 —
+  the exact era. Fully isolated, trivially removable (`docs/09-installed-software.md`),
+  reproducible (one image + one apt command). trusty is still served by
+  archive.ubuntu.com (it is NOT on old-releases.ubuntu.com — verified 2026-12-15).
+- **Status:** ✅ Adopted (Phase 1 complete; baseline build running with it).
+- **Consequences:** (+) Zero host pollution; exact toolchain era; uninstall = `podman rm`.
+  (−) EOL distro (frozen packages — fine for a build env); one more layer to understand.
+  Optional follow-up: build a custom kernel-only gcc toolchain (no glibc needed for kernel
+  builds) to remove the archive dependency permanently.
+
+## D11. mtkclient as the flashing/unlock path (Q1)
+
+- **Context:** Q1 (can we flash a custom boot.img?) gated all of Route A. The traditional
+  MediaTek path is SP Flash Tool — **Windows-only**. The device is MT8127 (BROM-era chip,
+  pre-DA-auth hardening).
+- **Decision:** Use **mtkclient** (GPL-3.0, Linux-native): BROM mode via vol±+power USB
+  connect; read back the stock `boot` partition as a backup *before* any custom flash;
+  flash via `writea`/`w`. No traditional bootloader-unlock command needed — BROM-level
+  access supersedes it. Verify empirically with `mtk.py info` when the tablet is available.
+- **Status:** 🟨 Planned — install deferred to the device-interaction phase (needs USB +
+  udev rules; see `09-installed-software.md` Layer 2).
+- **Consequences:** (+) Entire flash path stays on Linux; backup/restore built in
+  (anti-brick). (−) Requires physical access + one-time sudo for udev rules; MT8127
+  support to be confirmed on-device.
+
+## D12. Git for source-of-truth files; blobs stay out of git (checksummed instead)
+
+- **Context:** User asked for version control, then whether the large binary blobs
+  (stock ROM ~3.5 GB, GPL tar 1.2 GB, raw image 2 GB) should be saved in git too.
+- **Decision:** `git init` on the project; track **docs/, scripts/, tools/, .gitignore,
+  .gitattributes, checksums** only. Blobs are **gitignored** (git history is permanent —
+  a 2 GB image could never be removed later) but protected by a tracked
+  **SHA-256 manifest** (`docs/checksums.sha256`) + this docs set as the reference for
+  any external backup the user makes. Repo-local placeholder identity (`rhn <rhn@lunar>`)
+  — user to replace.
+- **Status:** ✅ Adopted (2026-12-15).
+- **Consequences:** (+) Full history/diffs/reverts of everything textual; tiny repo;
+  blob integrity verifiable. (−) Blobs need a separate backup strategy (external drive /
+  cloud) — manifest makes that safe to do.
+
 ---
 
 ## Decision index
@@ -116,3 +164,6 @@ it this way" record, complementary to `03-assumptions` (the "what we got wrong" 
 | D7 | 7-Zip + case-variant rescue | ✅ |
 | D8 | Unmodified baseline build first | 🟨 |
 | D9 | Gate on unlock/root questions | ⬜ |
+| D10 | Pinned podman trusty container (gcc 4.8.4) | ✅ |
+| D11 | mtkclient as flashing path | 🟨 |
+| D12 | Git for text; blobs checksummed, not committed | ✅ |

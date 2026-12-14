@@ -1,0 +1,33 @@
+# ARCHIVE DEFECT: unextractable symlink members in lenovo_tab3_7_essential_201601.tar
+# Discovered 2026-12-15 during Linux re-extraction (see docs finding F13).
+# The Lenovo tar merges two tree states: Sep-2015 real files/dirs AND Dec-2015
+# symlink members at the SAME paths. The symlink members are broken (self-loops,
+# circular refs, or nonexistent targets) and cannot coexist with the real dirs.
+# Resolution: keep the Sep-2015 real-file state (what any correct extractor yields);
+# these 25 symlink members are permanently unextractable by design.
+# Each path below exists on disk as a populated directory:
+Andy-lite-wifi-OSC/external/wpa_supplicant_8/wpa_supplicant_8/hostapd/src
+Andy-lite-wifi-OSC/external/wpa_supplicant_8/wpa_supplicant_8/wpa_supplicant/src
+Andy-lite-wifi-OSC/hardware/mediatek/wlan/wlan/wpa_supplicant_8/hostapd/src
+Andy-lite-wifi-OSC/hardware/mediatek/wlan/wlan/wpa_supplicant_8/wpa_supplicant/src
+Andy-lite-wifi-OSC/kernel-3.10/arch/arm/boot/dts/include/dt-bindings
+Andy-lite-wifi-OSC/ndk/sources/android/crazy_linker/minitest
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/insert.iterators/back.insert.iter.ops/back.insert.iter.opEQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/insert.iterators/front.insert.iter.ops/front.insert.iter.opEQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/insert.iterators/insert.iter.ops/insert.iter.opEQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/move.iterators/move.iter.ops/move.iter.op.+EQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/move.iterators/move.iter.ops/move.iter.op.-EQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/move.iterators/move.iter.ops/move.iter.opEQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/reverse.iterators/reverse.iter.ops/reverse.iter.op!EQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/reverse.iterators/reverse.iter.ops/reverse.iter.op+EQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/reverse.iterators/reverse.iter.ops/reverse.iter.op-EQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/reverse.iterators/reverse.iter.ops/reverse.iter.opEQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/reverse.iterators/reverse.iter.ops/reverse.iter.opEQEQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/reverse.iterators/reverse.iter.ops/reverse.iter.opgtEQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/predef.iterators/reverse.iterators/reverse.iter.ops/reverse.iter.opltEQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/stream.iterators/istreambuf.iterator/istreambuf.iterator_op!EQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/iterators/stream.iterators/istreambuf.iterator/istreambuf.iterator_opEQEQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/strings/basic.string/string.nonmembers/string_op!EQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/strings/basic.string/string.nonmembers/string_operatorEQEQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/strings/basic.string/string.nonmembers/string_opgtEQ
+Andy-lite-wifi-OSC/ndk/sources/cxx-stl/llvm-libc++/libcxx/test/strings/basic.string/string.nonmembers/string_opltEQ
