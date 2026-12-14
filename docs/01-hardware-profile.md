@@ -67,13 +67,14 @@ so, so nothing here is a guess. Where something is *not* verified, it is flagged
 | GPU family | ARM **Mali-400 / Mali-450** ("Utgard") | strings inside `libMali.so` |
 | Userspace driver | `libMali.so` (binary blob, 1,107,184 bytes) | `system.img` `/lib/libMali.so` |
 | OpenGL ES version | 2.0 (`ro.opengles.version=131072`) | `build.prop` |
-| Mainline Linux driver | **None exists** for Utgard | upstream knowledge (panfrost/lima do not cover it) |
+| Mainline Linux driver | `lima` (DRM) **does** cover Mali-400/450 Utgard — but needs a KMS display pipeline MT8127 lacks upstream; unusable in practice (corrected 2026-12-15, see A11) | mainline `drivers/gpu/drm/lima/Kconfig` + `arm,mali-utgard.yaml` binding |
 
 The `libMali.so` blob contains the strings `Mali-300`, `Mali-400`, and `Mali-450`
 (the driver supports a family of Utgard-series GPUs). The MT8127 pairs with a
-Mali-400-class GPU. **Critical consequence:** there is no open-source/mainline GPU
-driver for this hardware, so any Linux we run either uses the vendor blob or has no
-GPU acceleration at all.
+Mali-400-class GPU. **Critical consequence (corrected 2026-12-15, see A11):** an
+open-source Utgard driver *does* exist in mainline (`lima`), but it is experimental
+and needs a KMS display pipeline that MT8127 lacks upstream — so in practice any
+Linux we run either uses the vendor blob or has no GPU acceleration at all.
 
 ## 6. Wireless / connectivity
 

@@ -130,7 +130,7 @@ this kernel belongs to this firmware.
 
 ---
 
-## F7. GPU is Mali-400/450 ("Utgard") with no mainline driver
+## F7. GPU is Mali-400/450 ("Utgard"); mainline support exists (lima) but is unusable here
 
 **What:** The graphics hardware is an ARM **Mali-400/450** (Utgard family). The
 userspace driver is the binary blob `libMali.so`.
@@ -139,10 +139,14 @@ userspace driver is the binary blob `libMali.so`.
 strings — found `Mali-300`, `Mali-400`, `Mali-450`. No `mst_`/`utgard`/`midgard`/
 `bifrost` symbols (those belong to newer kernel-side drivers).
 
-**Why it matters:** Mainline Linux has **no Utgard driver** (`panfrost` supports
-Midgard+, `lima` does not cover Utgard). So a native/mainline Linux build would have
-**no GPU acceleration**. This is a hard constraint on the "native Linux" path and a
-reason to prefer the vendor kernel (which has the Mali blob + kernel-side driver).
+**Why it matters (corrected 2026-12-15 — see A11):** Mainline Linux *does* have an
+Utgard driver: **`lima`** (mainline Kconfig: "LIMA (DRM support for ARM Mali 400/450
+GPU)"; binding `arm,mali-utgard.yaml`). The original claim "lima does not cover
+Utgard" was **wrong**. The practical conclusion is unchanged, but the reason is:
+lima is experimental on Utgard **and** requires a DRM/KMS display pipeline — MT8127
+has no upstream display/board support at all (F11), so a mainline kernel cannot boot
+this tablet regardless. The vendor kernel (Mali blob + kernel-side driver) remains
+the only path with working graphics.
 
 ---
 
@@ -218,9 +222,14 @@ where `apt` can update the kernel) is **not viable** on this hardware.
 **How (converging evidence):**
 - No upstream **device tree** exists for MT8127 — mainline can't boot the board without
   someone writing board support (DT, pinmux, clocks) from scratch.
-- **No mainline Mali-Utgard GPU driver** (F7) → no graphics acceleration.
+- **No usable mainline GPU path**: `lima` covers Mali-400/450 (corrected F7/A11) but
+  needs a KMS display pipeline, and MT8127 has no upstream display/board support →
+  no graphics.
 - **No mainline CONSYS_8127 WiFi/BT driver** (F8) → no wireless.
 - The device is **32-bit ARM only**, which many modern mainline efforts deprioritize.
+- **Re-verified 2026-12-15:** current mainline has **no `mediatek,mt8127*` device-tree
+  binding** (`Documentation/devicetree/bindings/arm/mediatek/` contains only
+  audsys/mmsys/mt7622/mt7986 files). Phase 6 remains abandoned.
 
 **Why it matters:** It rules out the "official package support + kernel updates via
 apt" dream *in its purest form*. The realistic path is a **vendor-kernel rebuild**

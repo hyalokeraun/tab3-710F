@@ -150,8 +150,10 @@ Assumptions fall into three buckets:
 - **The assumption:** Booting a standard distro kernel (Debian/Ubuntu/postmarketOS)
   would give `apt`-manageable packages *and* kernel updates, like a normal Linux PC.
 - **How it turned out:** **Not viable for this hardware.** Mainline Linux has no
-  MT8127 device tree, no Mali-Utgard GPU driver, and no CONSYS_8127 WiFi driver
-  (F11). A native mainline boot would have no graphics and no wireless.
+  MT8127 device tree, and no CONSYS_8127 WiFi driver (F11). (The "no Mali-Utgard GPU
+  driver" part of this claim was later corrected — see A11: lima exists but is
+  unusable without board/display support.) A native mainline boot would have no
+  graphics and no wireless.
 - **What we did instead:** Reframed the goal around two realistic options:
   (a) **rebuild the vendor kernel** from source (full hardware support, manual updates),
   or (b) run a **chroot/proot Linux userland on stock Android** (full `apt`, shares the
@@ -174,6 +176,25 @@ Assumptions fall into three buckets:
   bytes containing the version string (F6).
 - **Lesson:** A magic number appearing in a binary isn't always *the* data — it can be
   a literal inside code/strings. Try all candidates and validate by result.
+
+---
+
+## A11. 🔴 "There is no mainline Linux driver for the Mali-Utgard GPU"
+
+- **The assumption:** F7 and A9 stated mainline has no Utgard driver ("lima does not
+  cover Utgard"), so a mainline kernel would have no graphics.
+- **How it turned out:** **Wrong.** Verified 2026-12-15 against current mainline:
+  `drivers/gpu/drm/lima/Kconfig` reads "LIMA (DRM support for ARM Mali 400/450 GPU)"
+  and the binding `Documentation/devicetree/bindings/gpu/arm,mali-utgard.yaml` exists.
+  lima was built for Utgard-class GPUs from the start.
+- **What it changes:** Nothing practical. lima is experimental on Utgard and requires
+  a DRM/KMS display pipeline; MT8127 has no upstream board support (no DT binding —
+  re-verified 2026-12-15, F11), so mainline still cannot boot or drive this tablet.
+  The vendor kernel remains the only path with working graphics (F7 conclusion holds,
+  reasoning corrected).
+- **Lesson:** "negative existence" claims ("no driver exists") written from memory go
+  stale or are plain wrong — they need a dated source check. This one was caught
+  during the publication freeze, before the docs went public.
 
 ---
 
